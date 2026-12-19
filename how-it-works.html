@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Grind District · How to play</title>
+<meta name="description" content="Find your way around Grind District, start a lesson, practise with play money and save your work.">
+<link rel="canonical" href="https://www.grinddistrict.app/how-it-works">
+<meta property="og:url" content="https://www.grinddistrict.app/how-it-works">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grind District" />
+<meta property="og:title" content="Grind District · How to play">
+<meta property="og:description" content="Learn to move around the city, find Campus and keep your first certificate.">
+<meta property="og:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:secure_url" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<meta name="twitter:title" content="Grind District · How to play">
+<meta name="twitter:description" content="Learn to move around the city, find Campus and keep your first certificate.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta name="twitter:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<link rel="icon" href="/grind-district-privacy-preview/favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="/grind-district-privacy-preview/demo/city-tour.css?replay=1">
+<script src="/grind-district-privacy-preview/demo/city-tour.js?replay=1" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"HowTo","name":"How to start Grind District, the free 3D city where you learn Web3","description":"Walk the city, finish a short lesson, it goes on your CV, claim a certificate.","estimatedCost":{"@type":"MonetaryAmount","currency":"USD","value":"0"},
+"step":[
+{"@type":"HowToStep","position":1,"name":"Enter as a guest","text":"Open Grind District on a phone or computer. Choose your age path. You need no wallet or account to start."},
+{"@type":"HowToStep","position":2,"name":"Find Campus","text":"In the full city, tap Lessons beside Online for the next unlocked lesson, or follow the gold beam to Campus. Use the map for travel options. The playable 3D tour requires WebGL 2."},
+{"@type":"HowToStep","position":3,"name":"Pass a lesson","text":"Finish the lesson decisions. Try the Playground to practise. Your pass is added to your in-game CV."},
+{"@type":"HowToStep","position":4,"name":"Explore the city","text":"Try a shift at McGrind for play money, read the McGrind market board, practise trading with in-game cash, and learn how crypto institutions and ETFs work at Grind Bank."},
+{"@type":"HowToStep","position":5,"name":"Share your proof","text":"Save your guest progress to a new account. Share a verified certificate from your profile. Minting on Base is optional."}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is Grind District free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It plays in the browser with nothing to download, and lessons, jobs and certificates are free."}},
+{"@type":"Question","name":"Do I need a crypto wallet?","acceptedAnswer":{"@type":"Answer","text":"No. You can start and earn certificates without a wallet. A wallet is only needed if you choose to mint a certificate on Base."}},
+{"@type":"Question","name":"Do I need to know anything about crypto first?","acceptedAnswer":{"@type":"Answer","text":"No. World 1 starts with how the internet and money work, and each lesson builds on the last."}},
+{"@type":"Question","name":"Is the trading real money?","acceptedAnswer":{"@type":"Answer","text":"No. Trading, perpetuals and DeFi use play money only. You cannot withdraw it or earn real money from the game."}}]}
+]}
+</script>
+</head>
+<body>
+<header>
+  <a class="logo" href="/grind-district-privacy-preview/" aria-label="Grind District home"><img src="/grind-district-privacy-preview/brand/logo-new.webp" width="733" height="453" alt="Grind District"></a>
+  <nav aria-label="How to play">
+    <a href="/grind-district-privacy-preview/demo">Demo</a>
+    <a href="/grind-district-privacy-preview/how-it-works" aria-current="page">Guide</a>
+  </nav>
+  <a class="btn primary play" href="/grind-district-privacy-preview/?src=guide">Play free</a>
+</header>
+<main class="guide">
+  <section class="hero">
+    <div>
+      <small>City guide · Web3 game</small>
+      <h1>How Grind District works</h1>
+      <p>Start in the plaza, walk to Campus and pass a lesson to see it on your CV. You can play as a guest without downloading anything or connecting a wallet.</p>
+      <div class="actions">
+        <a href="/grind-district-privacy-preview/demo" class="btn primary">Try the demo</a>
+        <a href="/grind-district-privacy-preview/?src=guide&amp;tour=zahra" class="btn">Walk in 3D</a>
+      </div>
+    </div>
+    <img src="/grind-district-privacy-preview/demo/replay-walk.webp" width="585" height="1266" alt="The gold Campus beam behind Grind Ring in the 3D plaza">
+  </section>
+  <section class="chapters" aria-label="City guide">
+    <h2>From your first tap to your CV</h2>
+    <details open><summary>01 · Enter the city</summary>
+      <p>Choose <b>Enter the City</b> and pick your age group. Players under 13 start at Junior Campus, teens at Teen Campus and adults in the full city. There’s no need to enter a birthday.</p>
+      <a class="btn" href="/demo#1">Replay entry</a>
+    </details>
+    <details><summary>02 · Walk and turn</summary>
+      <p>On your phone, drag the stick at the bottom right to walk and swipe elsewhere to turn. On a computer, use W A S D or the arrow keys and drag to look around.</p>
+      <p>Tap <b>Lessons</b> beside <b>Online</b> for the next unlocked Campus lesson. To go there on foot, follow the gold beam. For travel options, choose <b>Map</b> in the city menu and select Campus. The playable 3D tour needs WebGL 2.</p>
+      <a class="btn" href="/demo#3">Show the controls</a>
+    </details>
+    <details><summary>03 · Take a Campus lesson</summary>
+      <p>Start with how the internet works, then explore money, scams, blockchain, Web3 tools and careers. Watch the clips, answer the checks and visit the Playground for extra practice.</p>
+      <a class="btn" href="/grind-district-privacy-preview/?lesson=internet&amp;src=guide&amp;guided=1">Start the first lesson</a>
+    </details>
+    <details><summary>04 · Save your work</summary>
+      <p>Your guest CV stays on this device. After a pass, choose <b>Create free account</b>, pick a public Game ID and follow the sign-in prompts. Signing into an existing account opens its own progress.</p>
+      <p>Open <b>Profile</b> to find your CV and certificates. Once verified, you can share a certificate link. Minting a non-transferable copy on Base is optional.</p>
+      <div class="actions"><a class="btn" href="/demo#8">Replay sign-up</a><a class="btn" href="/grind-district-privacy-preview/certificates">Certificates</a></div>
+    </details>
+    <details><summary>05 · Try a job or practise trading</summary>
+      <p>Work a shift at McGrind, run a market stall or explore careers in the Builders Hub. The McGrind board explains market news, and Grind Bank covers custody, ETFs and savings.</p>
+      <p>The Trading floor lets you practise spot trades, perpetuals and DeFi with play money. There’s no native token, no cash withdrawal and no promise of profit.</p>
+      <a class="btn" href="/demo#11">Visit the Trading floor in the replay</a>
+    </details>
+    <details><summary>Is it free? Do I need a wallet?</summary><p>Lessons, jobs and certificates are free. You don’t need a wallet to start, practise or earn your first certificate. Only choose a wallet if you want to mint a verified certificate on Base.</p></details>
+  </section>
+</main>
+<footer>
+  <div class="actions">
+    <a class="btn" href="/grind-district-privacy-preview/vs-courses">Compare courses</a>
+    <a class="btn" href="/grind-district-privacy-preview/shipped.html">Updates</a>
+    <a class="btn" href="/grind-district-privacy-preview/stats.html">City stats</a>
+  </div>
+  <p class="note">© 2026 ZU LABS LTD, RC 10060779</p>
+</footer>
+<script>
+// Pass the visitor's source on: the ?src= they arrived with (or the site that sent them, from the referrer) goes to
+// the Play buttons and the other guide pages, so the city's stats can tell X from LinkedIn from Telegram.
+(function () {
+  try {
+    var q = new URLSearchParams(location.search), src = q.get('src') || q.get('utm_source') || ''
+    if (!src && document.referrer) {
+      var h = new URL(document.referrer).hostname.replace(/^www\./, '')
+      var known = [[/(^|\.)t\.co$|twitter\.com$|(^|\.)x\.com$/, 'x'], [/linkedin\.|lnkd\.in/, 'linkedin'], [/(^|\.)t\.me$|telegram/, 'telegram'], [/whatsapp/, 'whatsapp'], [/facebook\.|fb\.(com|me)/, 'facebook'], [/instagram\./, 'instagram'], [/warpcast|farcaster/, 'farcaster'], [/reddit\./, 'reddit'], [/youtube\.|youtu\.be/, 'youtube'], [/google\./, 'google'], [/bing\./, 'bing'], [/duckduckgo/, 'duckduckgo'], [/chatgpt\.|openai\./, 'chatgpt'], [/perplexity/, 'perplexity'], [/claude\.ai/, 'claude'], [/gemini\.google|bard\./, 'gemini'], [/github\./, 'github']]
+      if (!/grinddistrict/.test(h)) { src = 'web'; for (var i = 0; i < known.length; i++) if (known[i][0].test(h)) { src = known[i][1]; break } }
+    }
+    src = src.replace(/[^\w.-]/g, '').slice(0, 40)
+    if (!src) return
+    var page = location.pathname.replace(/\.html$/, '').replace(/^\//, '') || 'home'
+    var links = document.querySelectorAll('a[href^="/grind-district-privacy-preview/"]')
+    for (var j = 0; j < links.length; j++) {
+      var a = links[j], u = new URL(a.getAttribute('href'), location.origin)
+      if (/\.(png|jpe?g|webp|ico|txt|xml)$/.test(u.pathname)) continue
+      u.searchParams.set('src', src)
+      if (u.pathname === '/grind-district-privacy-preview/') u.searchParams.set('utm_content', page)
+      a.setAttribute('href', u.pathname + u.search + u.hash)
+    }
+  } catch (e) { /* links keep their own source */ }
+})()
+</script>
+</body>
+</html>

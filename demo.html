@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Grind District · Interactive demo</title>
+<meta name="description" content="Follow the interactive replay from guest entry to Campus, sign-up and the Trading floor.">
+<link rel="canonical" href="https://www.grinddistrict.app/demo">
+<meta property="og:url" content="https://www.grinddistrict.app/demo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grind District" />
+<meta property="og:title" content="Grind District · Interactive demo">
+<meta property="og:description" content="Tap through the real game screens to see how to join the city, find Campus and save your first certificate.">
+<meta property="og:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:secure_url" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<meta name="twitter:title" content="Grind District · Interactive demo">
+<meta name="twitter:description" content="Tap through the real game screens to see how to join the city, find Campus and save your first certificate.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta name="twitter:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<link rel="icon" href="/grind-district-privacy-preview/favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="/grind-district-privacy-preview/demo/city-tour.css?replay=1">
+<script src="/grind-district-privacy-preview/demo/city-tour.js?replay=1" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="/grind-district-privacy-preview/" aria-label="Grind District home"><img src="/grind-district-privacy-preview/brand/logo-new.webp" width="733" height="453" alt="Grind District"></a>
+  <nav aria-label="How to play">
+    <a href="/grind-district-privacy-preview/demo" aria-current="page">Demo</a>
+    <a href="/grind-district-privacy-preview/how-it-works">Guide</a>
+  </nav>
+  <a class="btn primary play" href="/grind-district-privacy-preview/?src=demo">Play free</a>
+</header>
+<main>
+  <section class="replay" data-replay aria-label="Interactive demo">
+    <div class="stage">
+      <div class="phone" id="phone">
+        <img src="/grind-district-privacy-preview/demo/replay-enter.webp" alt="Aerial view of Campus and the Enter the City button." width="585" height="1266" fetchpriority="high" id="screen" draggable="false">
+        <span hidden id="stamp">Example only</span>
+        <button hidden id="spot" type="button"><span></span></button>
+        <p hidden id="missing">This screen didn’t load. Tap Next to continue or Back to retry.</p>
+      </div>
+    </div>
+    <div class="copy">
+      <div aria-live="polite" aria-atomic="true">
+        <small>Interactive demo · <span id="count"></span></small>
+        <div id="progress" aria-hidden="true"></div>
+        <h1 id="heading">Enter as a guest</h1>
+        <p id="body">Open Grind District and choose Enter the City to play without a wallet or account.</p>
+      </div>
+      <div class="controls">
+        <button type="button" class="btn" id="back" disabled>← Back</button>
+        <button type="button" class="btn primary" id="next">Next →</button>
+        <button type="button" class="btn" id="auto" aria-pressed="false">Watch</button>
+      </div>
+      <noscript>Turn on JavaScript to try the replay, or choose Guide above for written instructions.</noscript>
+      <div class="actions">
+        <a class="btn" href="/grind-district-privacy-preview/?src=demo&amp;tour=zahra">Try the 3D tour</a>
+        <a class="btn" href="/grind-district-privacy-preview/?lesson=internet&amp;src=demo&amp;guided=1">First lesson</a>
+      </div>
+      <p class="note">This replay uses game captures. The live 3D tour requires WebGL 2.</p>
+    </div>
+  </section>
+</main>
+</body></html>

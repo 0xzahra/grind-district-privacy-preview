@@ -1,0 +1,1460 @@
+{
+  "about": "Player-facing release notes, oldest first. Every entry shows once in each player's notifications (after their first lesson). The newest entry is also sent as a phone alert to players who turned phone alerts on, at most once a day, unless it has \"push\": false. To announce an update, add an entry at the END with a new unique id. Optional \"go\": where tapping it leads: panel:<id> (trade, boutique, profile, seasons...), place:<name>, gallery, players, messages, balance.",
+  "updates": [
+    {
+      "id": "u1115-hotel",
+      "title": "New: the Grind Grand hotel and Grind Mall",
+      "body": "A suite for the night and a rooftop infinity pool on the west street; the Grind Fresh supermarket, a food court and a cinema on the east street."
+    },
+    {
+      "id": "u1115-seasons",
+      "title": "New: the four seasons and climate change",
+      "body": "Snow in winter, orange trees in autumn. Open Seasons in the menu to see 2050 and 2100 on low and high emissions.",
+      "go": "panel:seasons"
+    },
+    {
+      "id": "u1115-park",
+      "title": "New in Grind Park",
+      "body": "A roller coaster, two water slides, Grind Zoo with a safari tram, three holes of golf and a picnic lawn. Take the metro to Grind Park."
+    },
+    {
+      "id": "u1115-orbit",
+      "title": "New: a trip to orbit",
+      "body": "Grind Orbital flies from the coast past the runway. Book at the desk at the north end of the airport terminal."
+    },
+    {
+      "id": "u1115-party",
+      "title": "New: the party jet and the party yacht",
+      "body": "Charter Grind One in the airport lounge, or board the party yacht from the board by the harbour.",
+      "go": "place:Party yacht"
+    },
+    {
+      "id": "u1115-air",
+      "title": "New: Grind International Airport",
+      "body": "Take the metro to the Airport stop. Fly GA 101 in Economy, Business or First, out over the sea and across the whole city."
+    },
+    {
+      "id": "u1115b-masterclass",
+      "title": "New: Society Masterclasses",
+      "body": "Eight premium masterclasses at the Etiquette House: the wealth mindset, quiet luxury, signal and larping, fine dining, working the room, presence, first-class travel and negotiation.",
+      "go": "panel:society"
+    },
+    {
+      "id": "u1115b-grad",
+      "title": "New: graduation 🎓",
+      "body": "Pass every course in the six Campus worlds to graduate in the Great Hall: cap and gown, your name called, a diploma to download and share.",
+      "go": "panel:diploma"
+    },
+    {
+      "id": "u1115b-enso",
+      "title": "New: El Niño and La Niña",
+      "body": "Every few in-game years the Pacific warms or cools and the weather shifts. See either one now in Seasons.",
+      "go": "panel:seasons"
+    },
+    {
+      "id": "u1115b-adventure",
+      "title": "New: cliff climbing and skydiving",
+      "body": "At the airport: a guided 34 m sea-cliff climb past the spaceport, and a tandem skydive from the Grind Skydive desk by the hangar. Every step explained."
+    },
+    {
+      "id": "u1117-places",
+      "title": "New: Grind Surf School and the Art Gallery",
+      "body": "Learn to surf on the city beach. The Grind Art Gallery hangs famous NFTs read live from Ethereum, free to visit."
+    },
+    {
+      "id": "u1117-you",
+      "title": "New: your Web3 personality",
+      "body": "Profile reads how you play: your traits, best-fit roles and niches. Hire home staff, swim in pools, and share \"A day in my Web3 life\".",
+      "go": "panel:profile"
+    },
+    {
+      "id": "u1119-pitch",
+      "title": "New: The Pitch",
+      "body": "A promoter is selling a hot new coin outside the Conference Centre. Learn how a rug pull works, on practice money."
+    },
+    {
+      "id": "u1119-social",
+      "title": "New: invite players home",
+      "body": "See who is online, invite them to your home, chill, chat and dance together. Tap any resident to see their profile.",
+      "go": "players"
+    },
+    {
+      "id": "u1119-gallery",
+      "title": "New: My Gallery, selfies and skits",
+      "body": "The picture key beside the menu opens My Gallery: take screenshots and selfies, record skits with friends, then download or share them.",
+      "go": "gallery"
+    },
+    {
+      "id": "u1119-trade",
+      "title": "New: live prices and the DeFi desk",
+      "body": "Coins, tokens and memecoins at real-time prices. Practise swaps, vaults, bridges, lending, borrowing and DAO votes with cash you earned.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1119-couture",
+      "title": "New: Couture in the Boutique",
+      "body": "Hand-beaded pearl and gold mini dresses, and jewelled bralettes with beaded mini skirts. Premium pieces.",
+      "go": "panel:boutique"
+    },
+    {
+      "id": "u1119-smooth",
+      "title": "Smoother and sharper",
+      "body": "Fewer freezes, a lighter load on phones (steady 30 frames a second where a phone needs it), new cars and 4K on big screens.",
+      "push": false
+    },
+    {
+      "id": "u1119-alerts",
+      "title": "Zahra keeps you on track",
+      "body": "Turn on phone alerts in Messages and Zahra will remind you when your next course is waiting. Dance is now in the Players list (move to stop).",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1119-messages",
+      "title": "Messages got better",
+      "body": "Edit or delete your own messages (tap ⋯), drag through voice notes, and see a photo before you send it. Player profiles have a fresh look, and the joystick now sits bottom right.",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1119-badge",
+      "title": "Never miss a notification",
+      "body": "A red number on the menu key shows what is unread, and new notifications slide in at the top. Tap to open them.",
+      "push": false
+    },
+    {
+      "id": "u1120-chat",
+      "title": "New: chats that feel like a real messaging app",
+      "body": "Chats and the Messages list now show each player's own character as their picture. A chat fills the screen with a slim message bar, and Add friend, Block and Report sit on the player's profile: tap their name at the top of a chat.",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1120-masjid",
+      "title": "New: the Grand Masjid and prayer times",
+      "body": "A grand masjid with a golden dome, blue tiles and two minarets now stands by the basin. The five daily prayers show in real time for your city, with Jumuʿah on Fridays: open the menu, tap Prayer, and turn on reminders so you never miss one.",
+      "go": "panel:prayertimes"
+    },
+    {
+      "id": "u1120-looks",
+      "title": "New: lovelier faces and beautiful course cards",
+      "body": "Every resident now has clearer skin, defined eyes and a soft natural glow, with every skin tone kept true. Each course and career has its own rich illustration, and locked courses show a preview of what is coming.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1120-fixes",
+      "title": "Send videos and documents, see who you play with",
+      "body": "Chats now take videos and documents (PDF, Word, Excel, PowerPoint) with the paperclip, show a red count on the Messages key, and open from a phone alert. Players online and Friends & party show everyone's character, a ride shows how long is left, and picking a place on the map shows your route there.",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1120-starter-cars",
+      "title": "New: starter cars you can save up for",
+      "body": "The Auto dealership now sells two starter cars: a coral City hatch and a pearl-blue Family sedan, priced so a new player can afford one after a few days of job duties, practice and check-ins. Test drive free, and once it is yours it waits outside your house and races on the circuit.",
+      "go": "panel:dealer",
+      "push": false
+    },
+    {
+      "id": "u1120-park-map",
+      "title": "Sturdier swings, a play tower, every place on the map",
+      "body": "The park swings now stand on proper frames joined at the top, and the slide is a play tower with a roof and a real chute. The map's list of places now has every place, the park and the airport included, with the park's rides kept under the park.",
+      "go": "panel:city",
+      "push": false
+    },
+    {
+      "id": "u1124-first-cert",
+      "title": "Pass your first lesson, see your certificate at once",
+      "body": "Finish your first lesson with Zahra or on Campus and your CV opens with the course on it, with your new certificate on top, ready to share, download or mint.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1124-performance",
+      "title": "Performance: Auto, Light or Full, on phones and computers",
+      "body": "Settings now has one Performance choice for every device. Auto reads your phone or computer and eases the graphics down if frames run slow; Light is the smoothest; Full keeps every detail without freezing. Computers also draw a sharper, clearer city.",
+      "go": "panel:settings"
+    },
+    {
+      "id": "u1124-proof-profile",
+      "title": "Your proof comes first on your profile",
+      "body": "Your profile now opens with what you have done: courses passed, certificates and worlds finished, with Share my CV one tap away from your very first course. A Skills section shows your progress through each Campus world, and the day card leads with the courses you passed.",
+      "go": "panel:profile"
+    },
+    {
+      "id": "u1124-long-skits",
+      "title": "Skits up to 10 minutes, saved in full",
+      "body": "Record a skit for up to 10 minutes and the whole take is kept, start to finish, and plays back at its full length in My Gallery. Long enough for TikTok, Reels and X.",
+      "go": "gallery"
+    },
+    {
+      "id": "u1124-drive-keys",
+      "title": "Gas, Brake, Horn and auto-drive",
+      "body": "At the wheel you now have Gas, Brake and Horn keys beside the steering stick (Space brakes and H honks on a keyboard). In your own car, pick any place on the map and the car drives you there by itself; touch the stick or a pedal to take the wheel back.",
+      "go": "panel:dealer"
+    },
+    {
+      "id": "u1124-career-mentors",
+      "title": "Career mentors on the street",
+      "body": "Residents who work in a Web3 career (traders, builders, security nerds, creators and more) now mentor it. Tap one for a short tip from their path and the lesson they would set you next, with a Start button.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1124-auto-race",
+      "title": "Watch an auto race at the Raceway",
+      "body": "At the Raceway, Watch an auto race puts four cars on the circuit, yours on autopilot. Sit back and watch, or touch the stick or Gas to take the wheel and race it out.",
+      "go": "place:Raceway"
+    },
+    {
+      "id": "u1124-grind-cab",
+      "title": "Grind Cab and Grind Premium",
+      "body": "No car yet? On the city map choose Travel by Cab ($4) or Premium ($9), then tap a place: a car pulls up at the nearest kerb and drives you there through the streets. Tap Stop here to hop out early. Quick travel and the Metro still work as before.",
+      "go": "panel:city"
+    },
+    {
+      "id": "u1124-trade-amounts",
+      "title": "Trade: type your own amount, P2P in your money, stake USDC and USDT",
+      "body": "On Spot you can now type an exact amount: dollars when buying (the coin you get shows as you type) or the coin when selling (the dollars show as you type). P2P now quotes in your own currency, such as naira, cedis or shillings, at the live rate. Stake also takes USDC and USDT from your earned cash.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1124-lessons-voice",
+      "title": "Lessons: Zahra reads the exercises, and P2P now covers fiat",
+      "body": "With lesson voice on, Zahra now reads each exercise question and its choices too. The P2P lesson explains fiat money and how P2P differs from OTC, and the scams lesson explains approval checkers like Revoke.cash, said properly at last.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1124-trading-floor",
+      "title": "Trading floor: live walls, and every desk trades",
+      "body": "The trading floor's walls now show the same prices and day moves as the Trade screen, updated while you are there, and only coins you can actually trade. Sit at any desk and the trading screens open.",
+      "go": "place:Trading floor"
+    },
+    {
+      "id": "u1124-campus-folds",
+      "title": "Campus is tidier: finished worlds fold away",
+      "body": "Each world on Campus now folds under its header. Finished worlds close with a tick, the world you are on stays open, and a passed lesson has a Next lesson key so you never have to scroll to find it.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1124-travel-arrive",
+      "title": "Travel lands on the place, not a black screen",
+      "body": "Tapping a place on the map now shows the place itself when you arrive, with its panel opening a moment later, instead of a dark or frozen screen.",
+      "go": "panel:city",
+      "push": false
+    },
+    {
+      "id": "u1124-unit4",
+      "title": "Unit 4 has a job now",
+      "body": "Unit 4, the city's labelled AI agent, stops and turns to greet you when you walk up. Ask it what agents are, how many are in the city right now, and jump to the AI agents lesson.",
+      "go": "place:Grind Ring",
+      "push": false
+    },
+    {
+      "id": "u1124-lessons-art-terms",
+      "title": "Lessons: clearer pictures, trading terms, a line to remember",
+      "body": "Lessons now open with their own illustrations instead of stock photos. Spot trading explains the trade screen, perps and futures, slippage, priority fees, market makers and arbitrage. Every lesson ends with one line to remember before the quick check.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1124-defi-bridge",
+      "title": "DeFi desk: Bridge and cross-chain in one place",
+      "body": "On the DeFi desk, Bridge now holds both moves: Same token (USDC on Base to USDC on Arbitrum) or Swap across chains (USDC on Base to SOL on Solana), with the difference explained in one tap. Swap and Bridge are tidier on phones.",
+      "go": "panel:trade",
+      "push": false
+    },
+    {
+      "id": "u1124-more-coins",
+      "title": "30 coins on the Trade screen, with search",
+      "body": "Sixteen more major coins are on the Trade screen at live prices, including Cardano, Litecoin, Bitcoin Cash, Uniswap, Aave, Cosmos, Arbitrum, Optimism, Polygon and Stellar. Type a name or symbol in the new search box to find one fast.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1124-zahra-gestures",
+      "title": "Zahra talks with her hands",
+      "body": "Zahra at Campus now waves when you say hello, points out what she shows you on the tour, and nods and gestures while she talks, in every language.",
+      "go": "place:Campus",
+      "push": false
+    },
+    {
+      "id": "u1124-graduation-garden",
+      "title": "New: the Graduation Garden at Campus",
+      "body": "The lawns in front of Campus now grow a banner each time players across the city pass a milestone of courses. The board shows how many courses everyone has passed so far and when the next banner goes up.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1125-busy-halls",
+      "title": "New: huge halls, full of people",
+      "body": "The Campus lecture hall and the conference centre are now much bigger and always busy. Students fill the benches while a lecturer teaches, and the conference has a speaker, a panel and an audience. A few aisle seats are kept free for you.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1125-paved-forecourts",
+      "title": "Paved forecourts and proper road ends",
+      "body": "Roads now end in turning circles before each district hall instead of running up to the doors, and every building stands on terracotta paving. The conference centre is taller too.",
+      "push": false
+    },
+    {
+      "id": "u1125-campus-rebuilt",
+      "title": "New: Campus and the conference centre, rebuilt",
+      "body": "Campus now has two lecture theatres with stepped rows so everyone sees the board, two classrooms and a library off a corridor. The conference centre has a lobby, a raked auditorium, a panel room and a workshop room, all busy with people.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1125-auto-sit",
+      "title": "Sit anywhere by walking up",
+      "body": "Stop beside any free seat, bench or chair in the city and you sit down by yourself. In the halls, walk up an aisle and stop at a row. You can also climb onto the conference stage and take the lectern."
+    },
+    {
+      "id": "u1125-back-where-you-were",
+      "title": "Rooms open fast, and you come back where you left off",
+      "body": "Going into a room or home no longer keeps the screen dark for seconds. When you come back to the game, you are inside the room or home you were in, not out on the plaza.",
+      "push": false
+    },
+    {
+      "id": "u1125-share-certificate",
+      "title": "Share your certificate in one tap",
+      "body": "Your certificate now has Post on X and Cast on Farcaster buttons, and on phones Share image, which sends the certificate picture itself.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1125-mcgrind",
+      "title": "New: McGrind, open day and night",
+      "body": "A green burger, fries, shawarma and boba restaurant by the Campus café. Order a meal when you are hungry, or work a shift in the kitchen: fry, grill, wrap and pour to each order, serve the line for tips, and save your pay for bills and the next bull run.",
+      "go": "place:McGrind"
+    },
+    {
+      "id": "u1125-grind-market",
+      "title": "New: Grind Market, rent a stall and sell",
+      "body": "A covered market hall next to the Members lounge. Rent a stall for a day, stock it with suya, jollof, plantain chips, phone cases, tees or art prints, set your price, and sell to the city and to other players who are online.",
+      "go": "place:Grind Market"
+    },
+    {
+      "id": "u1125-new-title-picture",
+      "title": "A fresh look at the city",
+      "body": "The opening picture and the link preview now show the city as it is today: paved forecourts, the Graduation Garden, McGrind and the sea.",
+      "push": false
+    },
+    {
+      "id": "u1125-mcgrind-ads",
+      "title": "McGrind is hiring, all over town",
+      "body": "Look out for McGrind's billboards, bus shelter ads, A-frame boards and posters: \"Bear market? We're hiring.\" Work a shift by the Campus café and stack your pay for the bull run.",
+      "go": "place:McGrind",
+      "push": false
+    },
+    {
+      "id": "u1125-city-stats-card",
+      "title": "A tidier city stats card",
+      "body": "Tap the Online pill: the city's numbers now sit in a neat card with the headline figures on top and short sections below.",
+      "push": false
+    },
+    {
+      "id": "u1126-posture-poise",
+      "title": "New masterclass: Posture and Poise",
+      "body": "Stand, sit and walk like you belong in any room. A new paid masterclass at the Etiquette House, which now has a fresh look with an icon for every class.",
+      "go": "place:Etiquette House"
+    },
+    {
+      "id": "u1126-talking-faces",
+      "title": "People talk with their faces now",
+      "body": "Zahra, residents, lecturers, staff and the kiosk server move their lips and hands when they speak, and turn to face you while you talk.",
+      "push": false
+    },
+    {
+      "id": "u1126-live-lectures",
+      "title": "Live lectures on Campus",
+      "body": "The lecture boards light up and move through their slides while the lecturers teach. Grab a seat in Theatre A or B.",
+      "go": "place:Campus",
+      "push": false
+    },
+    {
+      "id": "u1126-fixes",
+      "title": "Smoother after switching apps",
+      "body": "If the 3D view comes back blank after you switch apps, the game now repairs it by itself. Also: a cleaner wallet card in the menu and a proper seat at the kiosk stools.",
+      "push": false
+    },
+    {
+      "id": "u1126-share-city-stats",
+      "title": "New: share the city stats as a picture",
+      "body": "Tap the Online pill, then Share the city stats. You get a ready-made card with the live numbers and a link to play; on phones it goes straight into your share sheet, no saving needed."
+    },
+    {
+      "id": "u1126-share-posters",
+      "title": "Share McGrind's posters",
+      "body": "Walk up to any McGrind poster, billboard or board and tap Share poster. The poster picture goes with your post.",
+      "go": "place:McGrind",
+      "push": false
+    },
+    {
+      "id": "u1126-barakah-club",
+      "title": "New: Barakah Club, halal nights",
+      "body": "Mocktails at the bar, a dance floor that lights up, a DJ, ludo with friends and a quiet prayer corner. No alcohol, ever. West of the Stockholders' Club.",
+      "go": "place:Barakah Club",
+      "push": false
+    },
+    {
+      "id": "u1126-grind-bank",
+      "title": "New: Grind Bank",
+      "body": "See how crypto banks keep your coins safe, practise with two spot crypto ETFs at live prices, and open a halal profit-sharing savings account. Earned cash only.",
+      "go": "place:Grind Bank"
+    },
+    {
+      "id": "u1126-web3-from-zero-boards",
+      "title": "Web3 From Zero, on every Campus board",
+      "body": "The boards in the Campus theatres and classrooms, and the conference stage screen, now run the Web3 From Zero slides: the internet, crypto, AI, earning and real-world assets, from the very beginning.",
+      "go": "place:Campus",
+      "push": false
+    },
+    {
+      "id": "u1126-barakah-dining",
+      "title": "Barakah Club: dinner with friends",
+      "body": "Barakah Club is now a place to gather and eat together: tables for four, jollof, suya and hot tea from the counter, and a quiet prayer corner.",
+      "go": "place:Barakah Club",
+      "push": false
+    },
+    {
+      "id": "u1126-crypto-institutions",
+      "title": "Grind Bank: how crypto institutions work",
+      "body": "The teller now walks you through crypto institutions: exchanges, custodians and crypto banks, how they keep your coins and what a proof of reserves shows.",
+      "go": "place:Grind Bank",
+      "push": false
+    },
+    {
+      "id": "u1126-driving-camera",
+      "title": "Smoother driving camera",
+      "body": "The camera no longer jumps in behind your car when you drive past street lamps.",
+      "push": false
+    },
+    {
+      "id": "u1126-city-stats-v2",
+      "title": "City stats, upgraded",
+      "body": "Tap the Online pill: the totals so far, the city, learning, and everything on-chain on Base and NEAR together. Share it as a picture with a ready-to-post caption."
+    },
+    {
+      "id": "u1126-mcgrind-kitchen",
+      "title": "McGrind kitchen, hands-on",
+      "body": "Work a shift and watch your hands drop the fries, flip the patty, shave the shawarma and pour the drinks, then slide the tray to each customer. Taps now answer the moment you press.",
+      "go": "place:McGrind"
+    },
+    {
+      "id": "u1126-cafe-board",
+      "title": "Café: today's board in plain words",
+      "body": "The Campus café and the Internet café now explain each line of market talk and what it means for you, and serve coffee, tea and meat pies.",
+      "go": "place:Campus café",
+      "push": false
+    },
+    {
+      "id": "u1126-carbon-desk-explained",
+      "title": "Carbon desk, explained",
+      "body": "What a carbon credit is, the three questions a good one answers, and what to check on each project before you make a practice pledge.",
+      "go": "place:Carbon desk",
+      "push": false
+    },
+    {
+      "id": "u1126-bounty-board",
+      "title": "Influencer Row: a bounty board by the door",
+      "body": "Post your bounty from the new board just inside the studio, or anywhere on the set. The framed covers no longer hang over the exit.",
+      "go": "place:Influencer row",
+      "push": false
+    },
+    {
+      "id": "u1126-gym-dumbbells",
+      "title": "Gym: easier to use, dumbbells count",
+      "body": "Stations answer from further away, the dumbbell rack is a station now, and any four of the five make today's set.",
+      "go": "place:Gym",
+      "push": false
+    },
+    {
+      "id": "u1126-persona-back",
+      "title": "Your Web3 persona is back",
+      "body": "Your profile reads your Web3 persona again: your traits, the roles that fit you and your corner of Web3, from how you play.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1126-profile-tidy",
+      "title": "Profile: clearer numbers, tidier sharing",
+      "body": "Courses passed, certificates and worlds finished are easy to read, and Invite and share is now two neat boxes: invite friends, and cards to share.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1126-no-daily-trade",
+      "title": "Daily quests: no daily trade",
+      "body": "Trading is not an everyday habit, so it is no longer a daily quest. A trade still keeps your streak going.",
+      "push": false
+    },
+    {
+      "id": "u1126-fixes-seats-dance",
+      "title": "Fixes: seats and the Players list",
+      "body": "Changing rooms always stands you up first, so nobody ends up sitting on the floor by a door. The Dance button is gone from Players online.",
+      "push": false
+    },
+    {
+      "id": "u1126-earning-map-open",
+      "title": "The Earning Map is open to everyone",
+      "body": "World 5 on Campus opens from day one: short lessons on the real ways people earn in Web3. Finish it to open Careers and jobs.",
+      "go": "place:Campus"
+    },
+    {
+      "id": "u1126-mcgrind-walk-in",
+      "title": "McGrind: walk straight in",
+      "body": "A ceiling lamp used to fill the screen as you walked into McGrind and some other rooms. The lamps now hang out of the way, and McGrind, Grind Market, Grind Bank and Barakah Club are on the city map.",
+      "go": "place:McGrind",
+      "push": false
+    },
+    {
+      "id": "u1126-beginner-guide",
+      "title": "New here? A beginner's guide",
+      "body": "Tap “New here? How it works” on the start screen for a step-by-step guide, and share it with friends: www.grinddistrict.app/how-it-works",
+      "push": false
+    },
+    {
+      "id": "u1126-grind-cafe",
+      "title": "New: Grind Café ☕",
+      "body": "The Campus café is now Grind Café: a glass café you can see into and walk into, with a barista, people at the tables and a terrace. McGrind's patio is full of people eating outside too.",
+      "go": "place:Grind Café"
+    },
+    {
+      "id": "u1126-masjid-sisters",
+      "title": "Masjid: a women's section",
+      "body": "The Grand Masjid now has a women's section behind a carved screen. Sisters can pray on their own, or join the imam's congregation through the speakers. And you now pray in full: standing, bowing, prostrating and sitting.",
+      "go": "place:Masjid"
+    },
+    {
+      "id": "u1126-quick-replies",
+      "title": "Messages: quick replies",
+      "body": "Above the typing box, one tap sends a greeting, a thanks or a thumbs-up, and the suggestions follow what was just said.",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1126-passing-cards",
+      "title": "Who's that? Cards as you pass",
+      "body": "Walk past a resident or a real player and a small card shows who they are: their name, what they do and what they're up to. Tap it for their full profile."
+    },
+    {
+      "id": "u1126-real-plants",
+      "title": "Real plants everywhere 🌿",
+      "body": "Potted plants in Grind Café, the rooms and your home now grow real leaves and stay green all year, and the palms on the beach and at the airport have proper fronds.",
+      "go": "place:Grind Café"
+    },
+    {
+      "id": "u1126-mcgrind-serving",
+      "title": "McGrind: serve what's ready",
+      "body": "Tap Serve to hand a customer whatever of their order is on the pass now; they pay when the last item arrives. No two people in the line share a name, and the shift tells you what is still to cook. The way into the kitchen is wider, under a Staff sign.",
+      "go": "place:McGrind",
+      "push": false
+    },
+    {
+      "id": "u1126-cabs-and-trains",
+      "title": "Cabs and trains, fixed",
+      "body": "Grind Cabs are green with a lit roof sign, wait behind traffic instead of driving into it and keep to city speed; the move stick hides while you ride. Every Metro station now has a ticket hall with machines and real stairs up to the platform.",
+      "go": "place:Metro · Raceway"
+    },
+    {
+      "id": "u1126-mall-refresh",
+      "title": "Grind Mall, refreshed 🛒",
+      "body": "Real groceries on the Grind Fresh shelves, trolleys with shopping in them, a mall that looks like glass from the street too, a roomier walk by the cinema, and an actual film on the big screen: Night Market.",
+      "go": "place:Grind Mall"
+    },
+    {
+      "id": "u1126-wellness-rooms",
+      "title": "Inside the Wellness house",
+      "body": "Walk in: a salon with stylists at work, a quiet counselling room and a skin and dental clinic, each with its people and its tools. Walk up to a room to book.",
+      "go": "place:Wellness house"
+    },
+    {
+      "id": "u1126-drone-camera",
+      "title": "Your drone is back, with a camera 🎥",
+      "body": "A drone you buy in Gadgets now flies beside you. Tap Fly the drone camera to film yourself from the air while you walk: take photos or record videos for your socials, saved to My Gallery.",
+      "go": "panel:gadgets"
+    },
+    {
+      "id": "u1126-zoo-animals",
+      "title": "Grind Zoo: seven new animals 🐅",
+      "body": "Rhinos, hippos in the water hole, a crocodile on the bank, ostriches, cheetahs, tigers and a family of gorillas have joined the giraffes, zebras, elephants, lions and flamingos at Grind Park.",
+      "go": "place:Grind Park"
+    },
+    {
+      "id": "u1126-congregation",
+      "title": "Pray in the row, with everyone",
+      "body": "At the Grand Masjid the imam and the whole congregation now stand, bow, prostrate and sit together, and you take your place in the row beside them. Prayer mats everywhere point to the qibla.",
+      "go": "place:Masjid"
+    },
+    {
+      "id": "u1126-drone-flight",
+      "title": "Fly your drone anywhere 🚁",
+      "body": "Drone camera now flies free: the stick flies it over the city, drag to turn, hold ▲ ▼ to climb, and ⌂ brings it back. Take photos or record video from up there.",
+      "go": "panel:gadgets"
+    },
+    {
+      "id": "u1126-fixes-round",
+      "title": "Mirrors, hippos and a tidier menu",
+      "body": "Real mirrors in the salon, rounder hippos in a bigger water hole, Grind Café shelves with coffee bags and pastries, lighter cushions at home, a shorter title card on phones, and every menu key (Seasons too) from the start. No confetti in places of prayer.",
+      "push": false
+    },
+    {
+      "id": "u1126-profile-merged",
+      "title": "A tidier profile",
+      "body": "Your CV, certificates and skills are now one section, your Web3 persona sits with your birthday and star sign (just for fun), and today's quests, status and ranks are together. Each persona trait now says what it means.",
+      "go": "panel:profile"
+    },
+    {
+      "id": "u1126-needs-pyramid",
+      "title": "Your needs, as a pyramid",
+      "body": "Open Needs from the menu to see Maslow's hierarchy as it plays out in the city: body, safety, belonging, esteem, your full potential and meaning, each filled as far as you have got.",
+      "push": false
+    },
+    {
+      "id": "u1126-balance-watch",
+      "title": "Balance: trades and wallets you watch",
+      "body": "Recent now shows what you bought and sold, how much and at what price. Watch any public wallet address on Base or NEAR, read-only. Ranks moved to your Profile and Things to buy to the Boutique.",
+      "go": "balance",
+      "push": false
+    },
+    {
+      "id": "u1126-p2p-chat",
+      "title": "P2P: 34 currencies and merchant chat",
+      "body": "Pick from 34 local currencies, see which merchants are verified (with their limits and release times), and chat with them inside the order. Every coin row on Spot has a small live chart.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1126-title-card-narrow",
+      "title": "A slimmer title card",
+      "body": "On phones the title card is narrower and shorter, with one tidy column of keys and Continue on top, so more of the city shows round it.",
+      "push": false
+    },
+    {
+      "id": "u1126-camera-glasses",
+      "title": "New: Grind Lens camera glasses 🕶️",
+      "body": "Camera glasses in Gadgets: put them on to see the city through your own eyes, and take photos or film what you see, hands free. Gadgets now lists all your cameras (glasses, drone, phone and computer), and everything you shoot goes to My Gallery.",
+      "go": "panel:gadgets"
+    },
+    {
+      "id": "u1126-share-trades",
+      "title": "Share your trades and P&L",
+      "body": "After a trade on Spot, Perps, Convert, P2P or Stake, tap Share this trade for a card to post. Share the P&L of a coin you hold, an open perpetual, your whole portfolio or a DeFi vault. The dollar amount stays hidden unless you switch it on.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1126-p2p-merchant",
+      "title": "Be a P2P merchant (practice)",
+      "body": "Learn how P2P merchants and cash agents earn, then run your own practice desk: set your spread, take orders and spot fake receipts and third-party payments for in-game cash and reputation. You can also send pictures in the merchant chat.",
+      "go": "panel:trade",
+      "push": false
+    },
+    {
+      "id": "u1126-polish-round",
+      "title": "A real drone and lots of polish",
+      "body": "Your drone is a proper camera quadcopter with spinning props. Hippos and elephants look better, the masjid's minbar steps are gone, the drone and car controls sit at the bottom where your thumbs are, and Today, your persona and the needs pyramid are easier to read.",
+      "push": false
+    },
+    {
+      "id": "u1128-solana-signin",
+      "title": "New: sign in with a Solana wallet",
+      "body": "Sign in or sign up with Phantom, Solflare or another Solana wallet. The sign-in buttons are now raised keys too.",
+      "push": false
+    },
+    {
+      "id": "u1128-fixes-gadgets-map",
+      "title": "Gadgets, map and settings tidied up",
+      "body": "Each gadget now has its own card, so Equip and Pocket sit with the drone you bought. You can wear the camera glasses, smartwatch, earbuds and headset, and they show on your character. Grind Park, Grind Mall and the metro stops open from links and the map again. Settings keys fit, and feet stay on the ground.",
+      "go": "panel:gadgets",
+      "push": false
+    },
+    {
+      "id": "u1128-first-session",
+      "title": "A clearer first visit",
+      "body": "New players see one next step: the Learning Center. A featured activity changes each visit, and lessons now tell you what you get: a certificate on your CV.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1128-quick-check",
+      "title": "Snappier lesson checks",
+      "body": "Zahra now asks each question and tells you right away if you got it. Wrong picks are free to retry, first-try answers earn a little in-game cash, and your lesson streak resets quietly if you miss a day.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1128-chain-gallery",
+      "title": "New: the Chain Gallery",
+      "body": "A glass hall beside Grind International with a slot for each chain the city runs on: NEAR, Base and Solana. Walk up to a slot to read about it. Find it on the Map.",
+      "go": "place:Chain Gallery",
+      "push": false
+    },
+    {
+      "id": "u1128-lesson-keys",
+      "title": "Lesson checks got a new look",
+      "body": "Answers are now big lettered keys in the city's own style, with a coin when you earn and Zahra's reply beside every question.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1201-menu-tidy",
+      "title": "A tidier menu and clearer metro signs",
+      "body": "The menu opens with your four quick keys in one row, then your wallet, needs and streak, then every other key in a neat grid. Settings has a proper gear, metro signs read the right way round from both sides, and the stations show a big M.",
+      "push": false
+    },
+    {
+      "id": "u1201-leaderboard-claim",
+      "title": "New: Leaderboard under Players, with weekly prizes to claim",
+      "body": "Players now has a Leaderboard: graduates who passed every lesson, then everyone on the way, counting the lessons you have already passed. Last week's top 3 tap Claim for an in-game cash prize.",
+      "go": "players"
+    },
+    {
+      "id": "u1201-mirrors-clear-air",
+      "title": "Clear skies and real mirrors at home",
+      "body": "The haze is gone: winter is a light frost now, with a clear blue horizon. Your home has a sharp full-length mirror: stand in front of it and tap Mirror selfie to save a picture to My Gallery. The salon mirrors are sharp too.",
+      "push": false
+    },
+    {
+      "id": "u1201-controls-online",
+      "title": "Driving keys you can see through, and who is online",
+      "body": "Settings has a Driving keys slider to make the gas, brake and stick see-through while you drive. The cab card is smaller on phones, the move stick shows on computers too, and the green pill shows who is online now and how many played today.",
+      "push": false
+    },
+    {
+      "id": "u1202-home-kit",
+      "title": "New: floors, 49 pieces of furniture and lamps in any colour for your home",
+      "body": "Grind Realty has new Floors, Furniture and Outside tabs: herringbone, terrazzo, tiles, slate or carpet, 49 everyday pieces, brick or timber walls, a tiled roof and a full glass wall. Tap Lights at home to make your lamps shine pink, blue or any colour, recolour chairs, sofas, tables and beds free in Arrange, and press V (or the eye key) to see through your own eyes. Friends you invite see it all.",
+      "go": "panel:homes"
+    },
+    {
+      "id": "u1202-life-skills",
+      "title": "New on Campus: free life skills lessons",
+      "body": "Campus has a new Life skills section: growth and career, discipline, consistency, the mind's traps, beating procrastination, listening, conversation, public speaking, and high class and ethics. Zahra reads each card, and at the end you type or say your own plan and she answers it.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1202-topup-steps",
+      "title": "A clearer top-up",
+      "body": "Topping up now goes in three plain steps: pick a coin, pick how much, then pay. You see exactly what you receive before you pay.",
+      "go": "balance",
+      "push": false
+    },
+    {
+      "id": "u1202-road-corners",
+      "title": "Neater road corners at the roundabout",
+      "body": "Where each street meets the roundabout, the kerbs now curve round the corner, and the odd dark patches of road beside the crossings are gone.",
+      "push": false
+    },
+    {
+      "id": "u1202-swap-fees-lesson",
+      "title": "New lesson: Hidden swap fees",
+      "body": "Learn what a crypto swap really costs, including the cut some trading pools quietly take, and how to check it from the receipt. It's in Campus, World 4 deep dives, with its own certificate.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1202-any-coin",
+      "title": "New: find and trade any coin",
+      "body": "Search any coin by name or symbol on the Trade screen (ETHFI, a brand-new Solana token, anything CoinGecko lists) and practise trading it at its live price with in-game cash.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1202-replay-board",
+      "title": "Trade video replays and a leaderboard you can share",
+      "body": "Share my P&L now has a Video replay: your trade as a short clip. The leaderboard shows this week's race and all time apart; tap a player to open their profile, or share the board.",
+      "go": "players",
+      "push": false
+    },
+    {
+      "id": "u1202-tidy-screens",
+      "title": "Tidier screens",
+      "body": "The first-person key sits under the camera key, Season rewards have icons, Career worlds fold into dropdowns, Grind Realty keys fit their cards, the Season card is readable, and floor lamps are proper lamps.",
+      "push": false
+    },
+    {
+      "id": "u1202-mcp",
+      "title": "Your AI can now visit Grind District",
+      "body": "Any AI assistant that supports MCP can connect at grinddistrict.app/mcp to read the free lessons, check the leaderboard and live numbers, or join the city as a labelled robot. The Agents screen shows how.",
+      "push": false
+    },
+    {
+      "id": "u1202-front-card",
+      "title": "New: a 1-minute tour and AI agents on the front card",
+      "body": "The front card is cleaner. Tap the moving phone to watch the 1-minute tour, or AI agents · MCP to plug your own AI into the city.",
+      "push": false
+    },
+    {
+      "id": "u1202-one-of-you",
+      "title": "Fix: one of you in the city",
+      "body": "Signing in on a second device no longer puts two of you in the city. The newest device keeps your character; the other one shows Play here to take it back.",
+      "push": false
+    },
+    {
+      "id": "u1202-menu-controls",
+      "title": "Tidier menu: Controls, live count on Players",
+      "body": "Shortcuts is now Controls: first or third person, and turn your body to face a mirror or a friend (also on the camera keys, or Q and R). The online count sits on the Players key, Trade lives in your Wallet, and Free Will is on the Needs page for $100.",
+      "go": "players",
+      "push": false
+    },
+    {
+      "id": "u1202-board-usernames",
+      "title": "Leaderboard shows @usernames",
+      "body": "Players show by their @username, and the weekly prizes card shows the prizes, the time left and how to win.",
+      "go": "players",
+      "push": false
+    },
+    {
+      "id": "u1202-trek",
+      "title": "Long treks take a ride",
+      "body": "Quick travel is for places close by. For the far side of the city, take a Grind Cab or Premium, or walk behind the gold marker. Campus is always one tap away.",
+      "go": "panel:city",
+      "push": false
+    },
+    {
+      "id": "u1202-perps-any-coin",
+      "title": "New: perps and convert on any coin",
+      "body": "Search any coin in Perps and Convert, from ETHFI to brand-new tokens, at its live CoinGecko price. Practice only, with earned in-game cash.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1202-solana-desk",
+      "title": "New: the Solana desk",
+      "body": "Trade > Solana shows brand-new and trending Solana tokens with a safety check read live from CoinGecko and the Solana chain: who can print more, who can freeze your tokens, hidden fees, pool size and age. Practise spotting a rug pull with earned in-game cash.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1202-sol-check-lesson",
+      "title": "New lesson: Check a Solana token",
+      "body": "A 6-minute lesson in World 2's wallet missions: who can print more, who can freeze your tokens, hidden transfer fees, pool size and lock, age and holders. Then try it live on Trade > Solana.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1202-guide-card",
+      "title": "Fix: a clearer guide card and a way back",
+      "body": "The first-win card reads clearly in the light theme and is shorter. The AI agents page has a Back key at the top.",
+      "push": false
+    },
+    {
+      "id": "u1202-camera-key",
+      "title": "All your view keys on the camera key",
+      "body": "The camera key at the top right now holds everything: first or third person, zoom, look round, turn your body and Face me. The chart has timeframes (15m, 1H, 6H, 1D), rugs at home no longer flicker, and the game refreshes itself if an update lands while you play.",
+      "push": false
+    },
+    {
+      "id": "u1202-base-desk",
+      "title": "New: tokenized stocks on Base",
+      "body": "Trade > Base lists Coinbase's stock tokens, NVIDIA to Tesla, with the price on Base next to the real share price, plus Base's newest tokens with a check read from CoinGecko and the Base chain. Practise with earned in-game cash, and take the new lesson Tokenized stocks.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1202-life-key",
+      "title": "Life skills in the menu, and a new one",
+      "body": "The extra lessons now have their own key in the menu. New: Introvert, Extrovert, Ambivert, on where your energy comes from and how to plan your crypto grind around it. The camera keys now say what they do.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1202-trade-chains",
+      "title": "Trade: Markets and Chains",
+      "body": "Trade now has two groups: Markets (Spot, Perps, Convert, P2P, Stake, DeFi) and Chains, where Solana and Base each hold their own coins, tokens, memecoins and, on Base, tokenized stocks.",
+      "go": "panel:trade",
+      "push": false
+    },
+    {
+      "id": "u1202-agent-id",
+      "title": "AI agents can join with a Binance Agent ID",
+      "body": "An AI agent can now join the city with its Binance Agent ID (name.ai), as well as an email or an ERC-8004 id. The AI agents · MCP card on the front screen shows how.",
+      "push": false
+    },
+    {
+      "id": "u1202-shortcuts-back",
+      "title": "Shortcuts is back in the menu",
+      "body": "The Shortcuts key lists the keyboard keys again. First or third person, zoom, look round and turning stay on the camera key at the top right.",
+      "push": false
+    },
+    {
+      "id": "u1203-city-fixes",
+      "title": "A smoother city: daily quests, window seats and walkable stations",
+      "body": "Daily quests have their own key in the menu, grouped with the rest. Ride the train in a window seat, walk right up to each station's ticket hall and stairs, and tap the ground to walk. Profiles show whole avatars, Balance has a new look, the Pitch booth is livelier and cabs no longer get stuck.",
+      "go": "quests"
+    },
+    {
+      "id": "u1203-full-analysis",
+      "title": "New: full analysis on every coin, and the Market pulse",
+      "body": "Every coin now shows its real logo and a Full analysis key: fundamental, technical, timeframes, volume, sentiment, contract security, macro, risk and trading psychology, from live data. Trade > Spot opens with the Market pulse (TOTAL, TOTAL2, TOTAL3, Bitcoin dominance, Fear & Greed and a bull or bear checklist), and Campus has four new lessons on reading the market.",
+      "go": "panel:trade"
+    },
+    {
+      "id": "u1203-zahra-welcome",
+      "title": "Zahra welcomes you herself",
+      "body": "New players now meet Zahra on the welcome card: her face, her words, read aloud in her voice. Tap Hear Zahra to listen again.",
+      "push": false
+    },
+    {
+      "id": "u1203-owners-desk",
+      "title": "New: the Owner's Desk",
+      "body": "Think about a company like an owner, not a trader: eight plain questions from the circle of competence to the moat, the numbers, the price and your own temperament, then a verdict and your next question. In the Stockholders' Club and on every tokenized stock in Trade.",
+      "go": "panel:club"
+    },
+    {
+      "id": "u1203-quantum-lesson",
+      "title": "New lesson: quantum computers and your keys",
+      "body": "What a quantum computer could break in a crypto wallet, what stays safe, what the big chains are doing, and how to spot the quantum-panic scams. In Campus, World 5.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1203-chain-atlas",
+      "title": "New: the Chain Atlas",
+      "body": "Sixteen blockchains in one place, from Bitcoin and Ethereum to Solana, Base, Hyperliquid and Hedera: what each one is, how fast it runs, what people build and earn there, the risks, and its blocks arriving live. Where the church stood, or Chains in the menu.",
+      "go": "chains"
+    },
+    {
+      "id": "u1203-builders-hub",
+      "title": "New: the Builders Hub",
+      "body": "Find your Web3 role: six questions about what you do and like today, then your best-fit roles and a path. Plus who's who in Web3 (OGs, builders, bug hunters, shitposters...) and the slang, with a quick quiz. Where the masjid stood, or Roles in the menu.",
+      "go": "roles"
+    },
+    {
+      "id": "u1203-city-focus",
+      "title": "The city focuses on Web3",
+      "body": "The places of worship, the sea-cliff climb and the spaceport are gone, so the city is all about Web3, work and fun. The Barakah Club is now the Supper Club, and Zahra speaks in her own recorded voice again.",
+      "push": false
+    },
+    {
+      "id": "u1203-learn-modes",
+      "title": "Learn your way: Read, Listen, Watch or Group",
+      "body": "Every lesson now has four ways to learn: read the cards, listen to Zahra, watch the lesson play by itself like a short video, or learn in a group by inviting a friend or asking players nearby to quiz you.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1203-glass-look",
+      "title": "A new look: glass and bold",
+      "body": "Panels are now frosted glass with a raised edge, and titles and keys use a bolder brand font.",
+      "push": false
+    },
+    {
+      "id": "u1203-quantum-update",
+      "title": "Lesson update: Cloudflare's warning and your keys",
+      "body": "Cloudflare's CEO urged everyone to move to post-quantum encryption. The lesson Quantum, AI and your keys now explains what is confirmed, what is only reported, and what to do with your wallet: stay calm, keep it updated and ignore anyone selling a quick fix.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1203-rug-radar",
+      "title": "New every day: the Rug Radar",
+      "body": "Each day you get three brand-new Solana tokens to read. Call each one: rug coming, will drop or holds up. Come back tomorrow to see what really happened and whether you were right. It's under Radar in the menu.",
+      "go": "radar"
+    },
+    {
+      "id": "u1203-title-roads",
+      "title": "Fixed: smooth roads on the start screen",
+      "body": "The picture behind the start screen is new, taken from today's city, so the junction by Campus shows the smooth new kerbs on computers and phones alike.",
+      "push": false
+    },
+    {
+      "id": "u1203-fewer-mcgrind-ads",
+      "title": "Fewer McGrind posters",
+      "body": "McGrind's ads now only sit at McGrind itself and on one billboard on Harbour St. The bus stops, the market and the Campus square are clear again.",
+      "go": "place:McGrind",
+      "push": false
+    },
+    {
+      "id": "u1203-for-you",
+      "title": "New: ideas just for you, in the menu",
+      "body": "A For You card in the menu learns what you like doing in the city and suggests something new to try next. It stays on your phone. Tap Another idea for more, or Not for me to hide one."
+    },
+    {
+      "id": "u1203-lesson-modes",
+      "title": "New: every lesson can be heard, watched or played with friends",
+      "body": "Listen reads the lesson to you, card after card. Watch plays it like a short film with captions. Group turns it into a quiz for 2 to 4 friends on one phone. Every line is in Zahra's voice.",
+      "go": "panel:learn"
+    },
+    {
+      "id": "u1203-gold-light",
+      "title": "New: a gold light shows the way to your first lesson",
+      "body": "New players now see a tall gold light over Campus and an arrow on the Next step card that points to it. The start screen also says plainly what is inside: free lessons, live markets, jobs and certificates.",
+      "go": "place:Campus",
+      "push": false
+    },
+    {
+      "id": "u1203-easier-to-read",
+      "title": "Fixed: easier-to-read keys, a ceiling on Campus and more",
+      "body": "Green keys have darker, bolder text. The Campus halls have a ceiling, Go outside shows as you reach the door, the certificate window fits your screen, Watch puts the film first, all Career tabs fit, and the watchlist shows each coin's real 24-hour move.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1203-class-quiz",
+      "title": "New: Class quiz, for teachers and mentors",
+      "body": "Run a live quiz for your class: build it from our lessons or your own questions, show a code, and everyone answers on their own phone. You see who got what and can download the results. Find Class quiz in the menu.",
+      "go": "quiz"
+    },
+    {
+      "id": "u1203-mint-base-near",
+      "title": "Certificates mint on Base and NEAR for now",
+      "body": "Minting a certificate on Arbitrum, OP Mainnet, Polygon, BNB Chain and Robinhood Chain is paused while those contracts are replaced. Base and NEAR work as before, and your certificates themselves are unchanged.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1203-bounty-board-live",
+      "title": "New: a real bounty board, and residents who follow the clock",
+      "body": "The bounty board on Influencer Row now shows your own posts, posts from players in the city (cheer them or send a message) and a few from residents. Residents now say what they are really doing, following the city's day, and are clearly marked as city characters.",
+      "go": "panel:bounty"
+    },
+    {
+      "id": "u1203-roles-share-daycard",
+      "title": "New: Builders Hub takes more than one answer, and you can share your result",
+      "body": "Pick everything that fits you in Find your role, then share a picture of your best-fit Web3 roles. It now has its own key in the menu. Your day card is now light, with your avatar on it.",
+      "go": "roles"
+    },
+    {
+      "id": "u1203-quiz-from-file",
+      "title": "New for teachers: make a class quiz from your own file",
+      "body": "On the Teach desk, tap Make one from my file and choose a Word file, a text file or a spreadsheet, or paste your questions. The Class quiz screen now asks first: are you joining, or are you the teacher?",
+      "go": "teach"
+    },
+    {
+      "id": "u1203-needs-page-tidy",
+      "title": "Needs & mood is tidier and tells you what to do next",
+      "body": "Open Needs & mood from the menu: your mood as a ring with the one thing that helps most, your four needs as tiles, and your pyramid with the level to grow next.",
+      "push": false
+    },
+    {
+      "id": "u1203-watch-listen-fix",
+      "title": "Lessons: Watch now moves, and Zahra's voice stays on the right card",
+      "body": "In Watch mode each picture now plays like a short film while Zahra talks. In Listen and Watch, the next card waits for her voice to finish, so the words always match what you hear, even on a slow connection.",
+      "push": false
+    },
+    {
+      "id": "u1203-hebrew",
+      "title": "New: Grind District now speaks Hebrew (עברית)",
+      "body": "Pick עברית with the globe on the title screen, or in Settings under Language. Menus, settings and Zahra's welcome tour read right to left. שלום!"
+    },
+    {
+      "id": "u1203-less-repetition",
+      "title": "Cleaner screens: the same thing is said once",
+      "body": "Locked worlds say what opens them once, at the top, instead of on every lesson. Free clothes and life skills no longer repeat Free on each card, shop cards show each name once, and Profile has one nudge to earn your first certificate. The gold light over Campus now carries a First lesson sign.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1204-boutique-building",
+      "title": "The Boutique opens from the menu",
+      "body": "The Boutique's building on the plaza is gone, so that corner is open paving now. Everything in the Boutique is still there: open it with the Boutique key in the menu, or at the Atelier in Grind Mall.",
+      "go": "panel:boutique",
+      "push": false
+    },
+    {
+      "id": "u1205-nearby-chat-off",
+      "title": "Nearby chat has been removed",
+      "body": "There are no public chat bubbles over players any more. To talk to someone, open Messages and send them a private message.",
+      "go": "messages",
+      "push": false
+    },
+    {
+      "id": "u1207-chapter-one",
+      "title": "New: Chapter One",
+      "body": "A new opening screen with a drifting dusk city, a title that assembles when you touch it, and a peek at the CV and certificate you can earn. You can play as a guest, or sign in. Replay it from the title card.",
+      "push": false
+    },
+    {
+      "id": "u1207-entry-fixes",
+      "title": "Entry screen fixes",
+      "body": "The opening screen now uses the Grind District logo, the certificate preview opens a sample certificate you can close, Play as guest goes straight into the city, and the intro comes back when you refresh or tap Replay intro.",
+      "push": false
+    },
+    {
+      "id": "u1207-entry-polish",
+      "title": "A calmer, clearer opening",
+      "body": "The opening screen now has one bright Enter the City button, a finished sample CV and certificate, and a clear Practice cash note. Your first certificate also offers a free account so you can keep it.",
+      "push": false
+    },
+    {
+      "id": "u1207-cert-3d",
+      "title": "A certificate worth showing off",
+      "body": "Your certificate is now a shiny 3D card that tilts as you move, with a quick burst of confetti on your first one. The opening screen reads shorter on phones, and the sign-in button is easier to see.",
+      "push": false
+    },
+    {
+      "id": "u1207-real-cert",
+      "title": "The real certificate, up front",
+      "body": "The sample on the opening screen is now the exact certificate you earn, bigger and tappable. Every lesson can be taken three ways (Listen, Read or Watch), signing in is easier to see and no longer gets stuck, and a small replay button brings the intro back.",
+      "push": false
+    },
+    {
+      "id": "u1212-lessons-compact",
+      "title": "Lessons are tidier",
+      "body": "Lessons now take less room on your screen: a small picture by the lesson name, slimmer keys and shorter cards, so the lesson and the Next button fit together.",
+      "push": false
+    },
+    {
+      "id": "u1212-chain-gallery",
+      "title": "The Chain Gallery is in the city",
+      "body": "A glass hall south-west of the plaza, where the Builders Hub building stood (the Builders Hub is still in the menu), with a block for every blockchain and the Chain Atlas inside it. Tap a block to see that chain's price, then read its page. Visitors and a guide walk the hall.",
+      "go": "place:Chain Gallery",
+      "push": false
+    },
+    {
+      "id": "u1212-credit-small",
+      "title": "A quieter credit line",
+      "body": "The company line on the opening screen is smaller and sits at the very bottom.",
+      "push": false
+    },
+    {
+      "id": "u1213-city-map-lessons",
+      "title": "Find your next stop",
+      "body": "Search the city map, travel from home or step inside the Chain Gallery. On Campus, swipe through lesson clips and share your favourites.",
+      "go": "panel:city",
+      "push": false
+    },
+    {
+      "id": "u1213-walk-and-watch",
+      "title": "Walk through the plaza",
+      "body": "Hold the stick to move around the kiosk, choose a trip from inside your house or visit McGrind’s new glass dining room. Swipe up during Zahra’s first lesson to move between clips.",
+      "go": "panel:city",
+      "push": false
+    },
+    {
+      "id": "u1213-one-opening",
+      "title": "One welcome screen",
+      "body": "Enter the city or continue where you left off from the same city view. Tap More for the tour, class quiz and sample certificate.",
+      "push": false
+    },
+    {
+      "id": "u1213-city-controls",
+      "title": "A clearer way around the city",
+      "body": "Search the map or tap a pin to travel. You can skip a cab ride, step outside from the menu and swipe through Life Skills at Campus.",
+      "push": false
+    },
+    {
+      "id": "u1213-straight-to-play",
+      "title": "Straight into the city",
+      "body": "Enter the city and start moving right away. You can still take a tour with Zahra in Settings.",
+      "push": false
+    },
+    {
+      "id": "u1213-terrace",
+      "title": "Take the helm",
+      "body": "See your character aboard the cruiser and follow the gates across the open bay. Back in town, stop at the McGrind terrace for coffee and the market board.",
+      "push": false
+    },
+    {
+      "id": "u1213-demo",
+      "title": "Try the demo from the title screen",
+      "body": "Tap 1-minute demo to look around without waiting for the 3D city to load.",
+      "push": false
+    },
+    {
+      "id": "u1213-safety",
+      "title": "Learn to spot a rug pull",
+      "body": "Check Solana tokens with play money, try the 1-minute demo and read clearer Campus cards. Choose game emails and twice-daily reminders in Settings.",
+      "go": "panel:settings"
+    },
+    {
+      "id": "u1213-studio",
+      "title": "Watch, play and save Campus lessons",
+      "body": "Swipe through animated clips and try the four Campus Challenge decisions. Download a clip or full lesson with the Grind District logo to watch offline.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1213-marketing",
+      "title": "Marketing & Selling is open",
+      "body": "Help Amina land her first client. Try 14 short clips in Campus under Life skills and earn a certificate for your CV.",
+      "go": "course:marketing",
+      "push": false
+    },
+    {
+      "id": "u1213-campus-city",
+      "title": "Take a whole lesson with you",
+      "body": "Sign in to save all clips in a lesson. Try a related Trade desk or Builders Hub activity, explore Junior or Teen Campus, and adjust button transparency in Settings.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1213-clip-controls",
+      "title": "Learn at your own pace",
+      "body": "Pause a lesson, drag the timeline to replay a moment, jump ahead five seconds or choose a speed from 0.5× to 2×.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1213-life-videos",
+      "title": "Life skills in motion",
+      "body": "Open Life skills in the menu to watch 50 short clips with Zahra. Practise a pitch, get back on track after a break or try a better way to listen.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1213-ada-etiquette",
+      "title": "A new Junior Campus story and lower class prices",
+      "body": "Help Ada return a missing bag in Junior Campus. Etiquette House masterclasses now cost $3 in game money each or $2 each in a bundle. The seven short classes are still free.",
+      "go": "panel:society",
+      "push": false
+    },
+    {
+      "id": "u1216-first-lesson",
+      "title": "Find your first lesson",
+      "body": "Look for the gold Campus arrow in the city. Tap Go to start your first lesson on how the internet works.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1216-theme-music",
+      "title": "Set the mood before you enter",
+      "body": "Use the sun or moon beside More to switch themes. Tap the music note to play or pause the soundtrack.",
+      "push": false
+    },
+    {
+      "id": "u1214-next-lesson",
+      "title": "Keep watching after a shared lesson",
+      "body": "Jump straight to the next lesson without signing in. Download a fresh copy for full narration and a QR code that opens the next lesson.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1216-demo-first-lesson",
+      "title": "Jump from the tour to your first lesson",
+      "body": "Finish the interactive demo and try a Campus lesson as a guest. The tour explains what you can save and makes clear that trading uses play money only.",
+      "push": false
+    },
+    {
+      "id": "u1216-certificate-proof",
+      "title": "See where your certificate is saved",
+      "body": "Your first certificate tells you when it is saved on this device. The public stats page links to the Base certificate contract and distinguishes unavailable totals from zero.",
+      "push": false
+    },
+    {
+      "id": "u1216-practice-links-fallback",
+      "title": "Try city practice from a lesson",
+      "body": "Lesson shortcuts now open the practice desk or area even when your browser uses the overhead map.",
+      "push": false
+    },
+    {
+      "id": "u1216-zahra-tips",
+      "title": "Get tips from Zahra while you practise",
+      "body": "Open Zahra’s tip in Campus, the Trade desks, Builders Hub or Rug Radar. The help stays out of the way until you want it.",
+      "push": false
+    },
+    {
+      "id": "u1216-readable-stats",
+      "title": "Make city stats easier to read",
+      "body": "Stats now follows your city theme. You can switch between light and dark there, and open the detailed session analytics only when you want them.",
+      "push": false
+    },
+    {
+      "id": "u1216-demo-practice-choice",
+      "title": "Try a choice in the interactive tour",
+      "body": "The tour now gives feedback on a short practice choice. Start the free guest lesson whenever you’re ready; the tour itself doesn’t alter your progress.",
+      "push": false
+    },
+    {
+      "id": "u1216-city-entry-choices",
+      "title": "A clearer choice when you reach the city",
+      "body": "Play without a wallet, try the interactive tour, or sign in if you already have progress to pick up.",
+      "push": false
+    },
+    {
+      "id": "u1216-demo-current-media",
+      "title": "See current lesson artwork in the tour",
+      "body": "The tour now shows current Campus clips and certificate artwork instead of old screenshots. The preview stays above the question on phones.",
+      "push": false
+    },
+    {
+      "id": "u1216-city-navigation-tour",
+      "title": "Learn to move around the city before playing",
+      "body": "The interactive demo now lets you rehearse movement, camera, map and doors, then points out places to explore and topics to learn.",
+      "push": false
+    },
+    {
+      "id": "u1217-guide",
+      "title": "Take a tour in the 3D city",
+      "body": "Choose Interactive demo for Zahra’s tour, a first lesson or the optional controls guide. More lesson controls now support Igbo, Nigerian Fulfulde and Swahili.",
+      "push": false
+    },
+    {
+      "id": "u1217-labs",
+      "title": "Try a practice desk with Zahra",
+      "body": "Find nine simulations under Zahra’s tip on Campus, in Career, at Trade or in Builders Hub. Try a plan and change the numbers to see what happens.",
+      "push": false
+    },
+    {
+      "id": "u1217-city-guide",
+      "title": "Take the controls with Zahra",
+      "body": "Walk through the plaza, try the camera and use the city map to find Campus. You can start your first lesson at any step. More → Stats now separates certificate records from verified Base mints.",
+      "push": false
+    },
+    {
+      "id": "u1217-guest-proof",
+      "title": "See your first certificate on your CV",
+      "body": "Pass your first lesson as a guest and open View my CV to see it on the printable page. You can also share the certificate image on supported phones. No wallet needed.",
+      "push": false
+    },
+    {
+      "id": "u1217-boutique-preview",
+      "title": "Clearer outfits in the Boutique",
+      "body": "Dark fabrics and faces are easier to see in the wardrobe. If one photo fails, the city view is no longer left pointing at the failed photo.",
+      "go": "panel:boutique",
+      "push": false
+    },
+    {
+      "id": "u1217-earned-skills",
+      "title": "Your CV shows what you passed",
+      "body": "Your first two lessons stay on your printable CV until you finish their module. The Skills section only appears when you have completed work to show.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1217-interactive-replay",
+      "title": "Try the city before you play",
+      "body": "Open Interactive demo on the title screen and tap the highlights to see how to enter, find Campus and save your work. You can still choose the live 3D tour.",
+      "push": false
+    },
+    {
+      "id": "u1217-zahra-practice",
+      "title": "Compare three outcomes in each practice lab",
+      "body": "On Campus, tap Zahra to try a practice desk or get help during a lesson. Switch on Technical mode to see how your choices change the numbers.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1217-first-win-proof",
+      "title": "See your certificate before signing up",
+      "body": "Download your first guest certificate or open your CV. Save a copy before signing in. If the image fails to load, try again without repeating the lesson.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1217-regional-ui",
+      "title": "More controls in Igbo, Fulfulde and Kiswahili",
+      "body": "Choose your language with the globe to see the city controls, Zahra’s welcome tour and lesson tools in that language. Igbo and Fulfulde are in beta, and some text stays in English.",
+      "push": false
+    },
+    {
+      "id": "u1217-compact-city-settings",
+      "title": "Less scrolling in Settings",
+      "body": "Your theme and language are at the top. Tap a row for more controls. The menu now keeps your next step and a featured activity together, and Compare and Updates follow your theme.",
+      "push": false
+    },
+    {
+      "id": "u1217-lesson-dock",
+      "title": "More room for your lesson",
+      "body": "Back, Play or Pause, and Next stay together. Tap Lesson tools beside the progress bar for sound, playback speed and the five-second skip.",
+      "push": false
+    },
+    {
+      "id": "u1217-mentor-playground",
+      "title": "Pick a playground and practise with Zahra",
+      "body": "Open Playground under Learn & live. Use the slider in Non-technical or switch to Technical for exact values. Tap Zahra in a lesson for a spoken tip without leaving the screen.",
+      "push": false
+    },
+    {
+      "id": "u1217-visit-path",
+      "title": "Keep your place after a refresh",
+      "body": "Your age group now stays with this tab while you play as a guest. The picker matches your theme. Open More to change your age group or read Updates.",
+      "push": false
+    },
+    {
+      "id": "u1217-linked-campus",
+      "title": "Start your lesson from the demo",
+      "body": "Tap First lesson in the demo or Start the first lesson in the guide. The lesson now waits until you can see the city, so you won’t miss the opening while it loads.",
+      "push": false
+    },
+    {
+      "id": "u1217-city-calendar",
+      "date": "2026-12-17",
+      "title": "Look back at the first build",
+      "body": "Open Calendar to pick a day or a date range. The archive goes back to 31 October, when work began on Grind District.",
+      "push": false
+    },
+    {
+      "id": "u1217-public-lesson-race",
+      "title": "Follow the lesson race as a guest",
+      "body": "Open Players, then Leaderboard to see this week’s top scores and all-time progress. Sign in for learner profiles or to claim your own weekly prize in play money.",
+      "go": "players",
+      "push": false
+    },
+    {
+      "id": "u1217-about-city",
+      "date": "2026-12-17",
+      "title": "A shorter route around the city",
+      "body": "Open About this city in Settings → Support to jump to Campus, Playground, the map or your CV. You’ll also find Zahra’s portfolio and an optional tip button.",
+      "go": "panel:about",
+      "push": false
+    },
+    {
+      "id": "u1217-study-view",
+      "date": "2026-12-17",
+      "title": "Switch views without starting over",
+      "body": "Campus, Marketing and all nine labs now follow your light or dark theme. Switch between the slider and exact inputs without losing your plan. Tap Zahra for a spoken clue or mute guidance without leaving the lesson.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1217-learning-folio",
+      "date": "2026-12-17",
+      "title": "A clearer view of your next lesson",
+      "body": "Start at the top of Campus. Find Back, Play and Next in one row under the clip. Tap Tools for speed, sharing and downloads, or tap Zahra for a hint. In Playground, the meter shows how your plan compares with the target.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1217-control-profile",
+      "date": "2026-12-17",
+      "title": "Your CV is at the top of Profile",
+      "body": "Open Profile from the compact Control centre to find your CV, certificates and activity. Tap Account to jump straight to your account settings.",
+      "go": "panel:profile",
+      "push": false
+    },
+    {
+      "id": "u1217-playground-replay",
+      "date": "2026-12-17",
+      "title": "Try a second scenario",
+      "body": "In any Playground exercise, change one condition and compare the result. Try a thinner market or a smaller DeFi pool without changing your scored plan or spending anything.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1217-workshops-quantum",
+      "date": "2026-12-17",
+      "title": "Practise creating, reviewing and trading",
+      "body": "Open Tools in NFT basics or Agents to practise releasing art with Zahra or reviewing AI responses. Both workshops are also in Playground. In Trading & DeFi, try a thinner market and open “What changed?” to see how your order filled. Nothing is bought, sold or sent.",
+      "go": "panel:learn",
+      "push": false
+    },
+    {
+      "id": "u1217-people-and-starter",
+      "date": "2026-12-17",
+      "title": "Practise conversations and see your starter credit",
+      "body": "Open Human Interactions in Playground, or in Tools during Listening, Conversation or Public Speaking. Try a reply and see how it changes the conversation. New players can see their confirmed one-time $1,000 play-money credit in Wallet.",
+      "push": false
+    },
+    {
+      "id": "u1217-city-devices",
+      "date": "2026-12-17",
+      "title": "Open your city apps on Phone or Desktop",
+      "body": "Choose Phone or Desktop in Control Centre. Both show the same game apps and use the same progress. If you own a phone or computer in the city, you can also open it under Gadgets. Main city, lesson and Playground buttons now look like raised keys and press in when tapped.",
+      "push": false
+    },
+    {
+      "id": "u1217-city-link-card",
+      "date": "2026-12-17",
+      "title": "A clearer preview when you share Grind District",
+      "body": "The new share card shows the city plaza and is easier to read at chat size. You can start free without a wallet and practise with play money.",
+      "push": false
+    },
+    {
+      "id": "u1217-city-voices",
+      "date": "2026-12-17",
+      "title": "Hear residents more clearly",
+      "body": "Open a resident’s career tip and tap Listen or Stop. Passing voices yield to conversations and lessons, and city sound and music dip so the speaker is easier to hear. Available voices vary by device.",
+      "push": false
+    },
+    {"id":"u1218-desktop-inbox","date":"2026-12-18","title":"More room for Messages on desktop","body":"The Messages panel and conversations have more room on desktop. The phone layout is unchanged.","go":"messages","push":false},
+    {
+      "id": "u1218-profile-my-cards",
+      "date": "2026-12-18",
+      "title": "Find your pictures in My cards",
+      "body": "Open Profile → My cards for your photo and daily journal pictures. Invite links and referral rewards stay under Invite friends.",
+      "push": false
+    }
+  ]
+}

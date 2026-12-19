@@ -1,0 +1,1 @@
+var e=[],t=!1;function n(){if(t||typeof window>`u`)return;t=!0;let n={register:(...t)=>{for(let n of t)n&&n.features&&!e.includes(n)&&e.push(n);return()=>{}}};try{window.addEventListener(`wallet-standard:register-wallet`,(e=>{try{e.detail(n)}catch{}}))}catch{}try{window.dispatchEvent(new CustomEvent(`wallet-standard:app-ready`,{detail:n}))}catch{}}export{n as watchSolanaWallets};

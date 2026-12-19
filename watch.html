@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Watch a lesson · Grind District</title>
+<meta name="description" content="Short animated lessons and student challenges from Grind District. Practice with play money.">
+  <script type="module" crossorigin src="./assets/watch-CcC_0SvV.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-BmaJr4lw.js">
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="./assets/cafeFlag-C5HoH-kI.js">
+  <link rel="modulepreload" crossorigin href="./assets/logic-DXTvPSSY.js">
+  <link rel="modulepreload" crossorigin href="./assets/i18n-CyvQeGyW.js">
+  <link rel="modulepreload" crossorigin href="./assets/speech-Bg1qolHi.js">
+  <link rel="modulepreload" crossorigin href="./assets/zahraGuide-BMJJqycH.js">
+  <link rel="modulepreload" crossorigin href="./assets/lifeArt-DhLniwdZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/worlds-ybbYkWQc.js">
+  <link rel="modulepreload" crossorigin href="./assets/qrcode-qqwtymiX.js">
+  <link rel="modulepreload" crossorigin href="./assets/lessonDownload-B5PDszaP.js">
+  <link rel="modulepreload" crossorigin href="./assets/workshopButton-DbtS1UfI.js">
+  <link rel="modulepreload" crossorigin href="./assets/studioPlayer-Brw922rs.js">
+  <link rel="stylesheet" crossorigin href="./assets/i18n-Cklc7Muo.css">
+  <link rel="stylesheet" crossorigin href="./assets/zahraGuide-DDxnEOxX.css">
+  <link rel="stylesheet" crossorigin href="./assets/lessonDownload-Dk7tj2FM.css">
+  <link rel="stylesheet" crossorigin href="./assets/studioPlayer-ConP1TyU.css">
+</head><body id="screening"><main><noscript>Turn on JavaScript to play this lesson.</noscript></main></body></html>

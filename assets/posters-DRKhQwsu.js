@@ -1,0 +1,1 @@
+import{a as e}from"./main-OlxXW9jX.js";var t=[...e],n=e=>t.find(t=>t.id===e);function r(e){return{short:`${e.caption} Play free 👇`,full:`${e.caption}\n\nGrind District is a free 3D city where you learn Web3, work real jobs like McGrind shifts, and earn a CV with certificates.\n\nPlay in your browser, no download:`}}export{t as FLYERS,n as flyerById,r as flyerCaption};

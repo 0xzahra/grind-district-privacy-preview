@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en" class="title-on">
+  <head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+    <meta charset="UTF-8" />
+    <!-- Site icon: the game logo (GRIND DISTRICT with the shrimp) on black; search engines use the 48 px PNG / .ico. -->
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./icons/icon-96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preload" as="image" href="./brand/logo-new.webp" type="image/webp" />
+    <link rel="preload" as="image" href="./brand/title-p.jpg?v=1203" media="(max-width: 820px), (orientation: portrait)" />
+    <link rel="preload" as="image" href="./brand/title-l.jpg?v=1203" media="(min-width: 821px) and (orientation: landscape)" />
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#070a09" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="A free Web3 learning game. Take short lessons, practise with play money and build an in-game CV. No wallet needed to start."
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Grind District · A free Web3 learning game</title>
+    <link rel="canonical" href="https://www.grinddistrict.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Grind District" />
+    <meta property="og:title" content="Grind District · Learn it, try it and prove it." />
+    <meta property="og:description" content="Read charts, spot scams and try minting NFTs with play money. Build your in-game CV as you pass lessons. Play free without a wallet." />
+    <meta property="og:url" content="https://www.grinddistrict.app/" />
+    <meta property="og:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+    <meta property="og:image:secure_url" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Grind District · Learn it, try it and prove it." />
+    <meta name="twitter:description" content="Read charts, spot scams and try minting NFTs with play money. Build your in-game CV as you pass lessons. Play free without a wallet." />
+    <meta name="twitter:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+    <meta name="twitter:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"Grind District","url":"https://www.grinddistrict.app/","description":"A free Web3 learning game. Take short lessons, practise with play money and build an in-game CV. No wallet needed to start.","genre":["Educational","Life simulation"],"applicationCategory":"EducationalApplication","operatingSystem":"Web browser","gamePlatform":["Web browser","Mobile web"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":["en","ar","he","zh","es","ha","sw","ja","ko","tr","fr","pt","hi","yo"],"author":{"@type":"Person","name":"Zahra Usman"},"sameAs":["https://github.com/0xzahra/Grind-district"]}
+    </script>
+    <script>
+    // First paint: keep ?src= / ?ref= / utm_* so guests and later sign-ins keep their source (no PII).
+    (function () {
+      try {
+        // A browser seen for the first time: flagged here, because this script writes gd.attribution before the
+        // game's own tracking runs (which used to take that as "seen before" and never count the first visit).
+        if (!localStorage.getItem('gd.guestId')) { localStorage.setItem('gd.guestId', (crypto.randomUUID && crypto.randomUUID()) || String(Date.now())); localStorage.setItem('gd.fresh', '1'); }
+        var q = new URLSearchParams(location.search), got = {}, k, v;
+        q.forEach(function (val, key) { if ((key === 'src' || key === 'ref' || key.indexOf('utm_') === 0) && val) got[key] = String(val).slice(0, 80); });
+        var raw = localStorage.getItem('gd.attribution');
+        var cur = raw ? JSON.parse(raw) : null;
+        if (!cur) localStorage.setItem('gd.attribution', JSON.stringify(Object.assign({ landing: location.pathname, at: new Date().toISOString() }, got)));
+        else if (got.src && !cur.src) { for (k in got) cur[k] = got[k]; localStorage.setItem('gd.attribution', JSON.stringify(cur)); }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-DHTKoBgN.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-BmaJr4lw.js">
+  <link rel="modulepreload" crossorigin href="./assets/cafeFlag-C5HoH-kI.js">
+  <link rel="modulepreload" crossorigin href="./assets/logic-DXTvPSSY.js">
+  <link rel="modulepreload" crossorigin href="./assets/i18n-CyvQeGyW.js">
+  <link rel="modulepreload" crossorigin href="./assets/starterReceipt-DvFyQ-6s.js">
+  <link rel="stylesheet" crossorigin href="./assets/i18n-Cklc7Muo.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CA_ReyEx.css">
+</head>
+  <body>
+    <div id="app">
+      <canvas id="view" aria-label="Grind District. Walk with the keyboard or the on-screen stick."></canvas>
+      <div id="hud">
+        <a class="map-demo" href="/grind-district-privacy-preview/demo">Interactive demo</a>
+        <h1 class="sr-only">Grind District</h1>
+        <header>
+          <img class="hud-logo-new" src="./brand/logo-new.webp" width="733" height="453" alt="Grind District" />
+          <p class="pills hud-cluster" id="hud-balance-cluster" aria-label="In-game status">
+            <button id="pill-ledger" type="button" class="pill balance-chip" title="In-game balance (practice dollars)">Balance $0.00</button>
+            <!-- Rank, district and season no longer sit beside the balance (HUD stays clear); they live in Profile, Map and Season. -->
+            <button id="pill-rank" type="button" class="pill" hidden>Shrimp</button>
+            <button id="pill-place" type="button" class="pill" title="Open the City directory" hidden>The Plaza</button>
+            <button id="pill-season" type="button" class="pill" hidden>Bull</button>
+            <span id="pill-focus" class="pill" hidden>Focus</span>
+          </p>
+          <button id="rail-toggle" type="button" aria-label="Menu" aria-expanded="false" title="Menu"><span class="cc-dot" hidden></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+          <button id="shot" type="button" aria-label="My Gallery: your screenshots, selfies and skits" title="My Gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m4 17 5-4.5 3.5 3L16 12l4 4"/></svg></button>
+          <button id="ask-zahra" type="button" hidden aria-label="Ask Zahra: any question about Web3" title="Ask Zahra"><span class="azh-face" aria-hidden="true"></span><span class="azh-tag" aria-hidden="true">Ask</span></button>
+          <div id="cam-dock" class="cam-dock" hidden>
+            <button id="cam-toggle" type="button" class="cam-toggle" aria-label="Camera controls: turn, look around, zoom" aria-expanded="false" aria-controls="cam-panel" title="Camera controls">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M12 3l-2 2M12 3l2 2M12 21l-2-2M12 21l2-2M3 12l2-2M3 12l2 2M21 12l-2-2M21 12l-2 2"/></svg>
+            </button>
+            <div id="cam-panel" class="cam-panel" hidden role="group" aria-label="Camera controls">
+              <button id="cam-zoom-in" data-label="Zoom in" type="button" class="cam-btn" aria-label="Zoom in" title="Zoom in">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5M10.5 7.5v6M7.5 10.5h6"/></svg>
+              </button>
+              <button id="cam-zoom-out" data-label="Zoom out" type="button" class="cam-btn" aria-label="Zoom out" title="Zoom out">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5M7.5 10.5h6"/></svg>
+              </button>
+              <button id="cam-turn-left" data-label="Look left" type="button" class="cam-btn cam-arrow" aria-label="Look left" title="Look left">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 9.2A8.4 8.4 0 1 1 5.6 17.6"/><path d="M3.6 3.8v5.6h5.6"/><circle cx="12" cy="12" r="1.6"/></svg>
+              </button>
+              <button id="cam-orbit" data-label="Look right" type="button" class="cam-btn cam-arrow" aria-label="Look right" title="Look right">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.8 9.2A8.4 8.4 0 1 0 18.4 17.6"/><path d="M20.4 3.8v5.6h-5.6"/><circle cx="12" cy="12" r="1.6"/></svg>
+              </button>
+              <button id="cam-body-left" data-label="Turn left" type="button" class="cam-btn cam-arrow" aria-label="Turn your body left (Q)" title="Turn your body left (Q)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.6" r="2.2"/><path d="M12 7.4v6.4M8.8 10.2h6.4"/><path d="M19 17.2c-1.7 1.6-4.2 2.6-7 2.6s-5.3-1-7-2.6"/><path d="M5 17.2l.2 3.4M5 17.2l3.3.6"/></svg>
+              </button>
+              <button id="cam-body-right" data-label="Turn right" type="button" class="cam-btn cam-arrow" aria-label="Turn your body right (R)" title="Turn your body right (R)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.6" r="2.2"/><path d="M12 7.4v6.4M8.8 10.2h6.4"/><path d="M5 17.2c1.7 1.6 4.2 2.6 7 2.6s5.3-1 7-2.6"/><path d="M19 17.2l-.2 3.4M19 17.2l-3.3.6"/></svg>
+              </button>
+              <button id="cam-face-me" data-label="Face me" type="button" class="cam-btn cam-arrow" aria-label="Face the camera" title="Face the camera">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.2"/><path d="M6.2 20a5.8 5.8 0 0 1 11.6 0"/><circle cx="10.8" cy="8" r=".5"/><circle cx="13.2" cy="8" r=".5"/></svg>
+              </button>
+            </div>
+          </div>
+          <nav id="nav" class="cc" aria-label="Control centre">
+            <div class="cc-grid">
+              <div class="cc-heading">
+                <h2>Control centre</h2>
+                <button id="cc-dismiss" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>Close</button>
+              </div>
+              <button type="button" class="cc-card cc-wide" id="cc-learn" aria-label="Learn at Campus"><span class="cc-circle cc-accent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 12 5l9 3.5-9 3.5-9-3.5Zm3 2.2V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.3M21 8.5V14"/></svg></span><span class="cc-learn-text"><strong id="cc-learn-title">Learn at Campus</strong><small id="cc-learn-sub">Your first lesson · about a minute · it goes on your CV</small></span></button>
+              <div class="cc-card cc-quad">
+                <button id="cc-msg" type="button" class="cc-btn" aria-label="Messages" title="Messages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/></svg><span class="cc-btn-label">Inbox</span></button>
+                <button id="cc-bell" type="button" class="cc-btn" aria-label="Notifications" title="Notifications"><span id="cc-bell-badge" class="cc-badge" hidden></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15L6 16Zm4 4h4"/></svg><span class="cc-btn-label">Alerts</span></button>
+                <button id="nav-city" type="button" class="cc-btn" aria-label="Map" title="Map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg><span class="cc-btn-label">Map</span></button>
+                <button id="go-home" type="button" class="cc-btn" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4v-9Z"/></svg><span class="cc-btn-label">Home</span></button>
+              </div>
+              <button type="button" class="cc-card cc-wide" id="cc-status" aria-label="Wallet: balance and transactions"><span class="cc-circle cc-accent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7.6V7a2 2 0 0 1 2-2h9.5v2.6"/><rect x="3" y="7.6" width="18" height="12" rx="2.6"/><path d="M21 11.4h-3.6a2.2 2.2 0 0 0 0 4.4H21"/><circle cx="17.5" cy="13.6" r=".55" fill="currentColor"/></svg></span><span class="cc-wal-text"><em class="cc-wal-eyebrow">Wallet · in-game</em><strong id="cc-balance">$0.00</strong><small id="cc-rank">Shrimp</small></span><span class="cc-wal-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></svg></span></button>
+              <button type="button" class="cc-card cc-wide" id="cc-needs" aria-label="Needs and mood"></button>
+              <p class="cc-cat" role="presentation">You</p>
+              <button id="nav-profile" type="button" class="cc-item" aria-label="Profile"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0"/></svg></span><span class="cc-label">Profile</span></button>
+              <button id="cc-quests" type="button" class="cc-item" aria-label="Daily quests"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.5h10M10 12h10M10 17.5h10"/><path d="m3.6 6.6 1.3 1.3 2.4-2.6M3.6 12.1l1.3 1.3 2.4-2.6M3.6 17.6l1.3 1.3 2.4-2.6"/></svg><span id="cc-quests-left" class="cc-live" hidden></span></span><span class="cc-label">Quests</span></button>
+              <button id="cc-career" type="button" class="cc-item" aria-label="Learn"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg></span><span class="cc-label">Learn</span></button>
+              <button id="cc-radar" type="button" class="cc-item" aria-label="Rug Radar: three new tokens every day, results tomorrow"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.2"/></svg><span id="cc-radar-dot" class="cc-live" hidden>1</span></span><span class="cc-label">Radar</span></button>
+              <p class="cc-cat" role="presentation">Learn &amp; live</p>
+              <button id="nav-extras" type="button" class="cc-item" aria-label="Extra lessons: life skills"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10"/><path d="M12 13c-3.6 0-6-2.4-6-6 3.6 0 6 2.4 6 6Z"/><path d="M12 11c0-3.6 2.4-6 6-6 0 3.6-2.4 6-6 6Z"/><path d="M8 20h8"/></svg></span><span class="cc-label">Life skills</span></button>
+              <button id="nav-chains" type="button" class="cc-item" aria-label="Chain Atlas: every big blockchain, live"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="8" height="6" rx="3"/><rect x="13" y="9" width="8" height="6" rx="3"/><path d="M9 12h6"/></svg></span><span class="cc-label">Chains</span></button>
+              <button id="nav-hub" type="button" class="cc-item" aria-label="Builders Hub: Web3 roles, slang and your Web2 to Web3 path"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/><path d="M17.5 4.5l1.5-1.5M19 7h2"/></svg></span><span class="cc-label">Builders Hub</span></button>
+              <button id="nav-quiz" type="button" class="cc-item" aria-label="Class quiz: join with a code, or run one for your class"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m8.5 10 2.2 2.2 4.8-4.6"/></svg></span><span class="cc-label">Class quiz</span></button>
+              <p class="cc-cat" role="presentation">People &amp; settings</p>
+              <button id="nav-players" type="button" class="cc-item" aria-label="Players online: profiles, messages and home invites"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.6-.3 4.8 1.2 5.5 4.3"/></svg></span><span class="cc-label">Players</span></button>
+              <button id="nav-boutique" type="button" class="cc-item" aria-label="Boutique"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Zm3 0a3 3 0 0 1 6 0"/></svg></span><span class="cc-label">Boutique</span></button>
+              <button id="nav-settings" type="button" class="cc-item" aria-label="Settings"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3h3.4l.5 2.4 1.7.7 2-1.4 2.4 2.4-1.4 2 .7 1.7 2.4.5v3.4l-2.4.5-.7 1.7 1.4 2-2.4 2.4-2-1.4-1.7.7-.5 2.4h-3.4l-.5-2.4-1.7-.7-2 1.4-2.4-2.4 1.4-2-.7-1.7L3 13.7v-3.4l2.4-.5.7-1.7-1.4-2 2.4-2.4 2 1.4 1.7-.7z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="cc-label">Settings</span></button>
+              <button id="cc-keys" type="button" class="cc-item" aria-label="Shortcuts: the keyboard keys"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg></span><span class="cc-label">Shortcuts</span></button>
+              <button id="nav-trade" type="button" class="cc-item" hidden aria-label="Trade"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v14h16M8 15l3.5-4 3 2.5L19 8"/></svg></span><span class="cc-label">Trade</span></button>
+              <button id="nav-courses" type="button" class="cc-item" hidden aria-label="Courses"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 12 3l9 3.5-9 3.5-9-3.5Zm3 2.2V14c0 1.7 2.7 3 6 3s6-1.3 6-3V8.7M21 6.5V12"/></svg></span><span class="cc-label">Courses</span></button>
+              <button id="cc-feed" type="button" class="cc-item" hidden aria-label="City Feed"><span class="cc-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></svg></span><span class="cc-label">Feed</span></button>
+            </div>
+            <div class="cc-keys" id="cc-keylist" hidden>
+              <dl><dt>W A S D / arrows</dt><dd>Walk</dd><dt>Shift</dt><dd>Run</dd><dt>Drag</dt><dd>Look around</dd><dt>Scroll</dt><dd>Zoom in / out</dd><dt>E</dt><dd>Enter / interact</dd><dt>M</dt><dd>Map</dd><dt>H or Home</dt><dd>Go home</dd><dt>Enter</dt><dd>Messages</dd><dt>V</dt><dd>First / third person (in homes and places)</dd><dt>Q / R</dt><dd>Turn your body left / right</dd><dt>Esc</dt><dd>Close panel</dd></dl>
+            </div>
+            <section id="cc-sheet" class="cc-sheet" hidden aria-live="polite"><header><button id="cc-sheet-back" type="button" class="cc-back" aria-label="Back">‹ Back</button><h2 id="cc-sheet-title"></h2></header><div id="cc-sheet-body"></div></section>
+            <button id="cam-in" type="button" hidden></button><button id="cam-out" type="button" hidden></button><button id="cam-turn" type="button" hidden></button>
+          </nav>
+          <p id="cc-readout" hidden></p>
+          <canvas id="map" width="180" height="180" aria-label="City map. Tap it for the directory. C campus, F trading floor, I influencer row, T trenches."></canvas>
+        </header>
+        <div class="tools">
+          
+        </div>
+        <div id="dock">
+          <p id="toast" hidden></p>
+          <aside id="caption" hidden>
+            <h2 id="cap-title"></h2>
+            <p id="cap-body"></p>
+          </aside>
+          <button id="act" type="button" class="primary" hidden>Enter</button>
+          <p id="hint"></p>
+        </div>
+      </div>
+      <div id="stick" role="group" aria-label="Move joystick">
+        <div id="nub"></div>
+      </div>
+      <div id="sheet" hidden></div>
+      <div id="menu" class="entry-on">
+        <canvas id="menu-preview" aria-hidden="true"></canvas>
+        <div id="menu-poster" aria-hidden="true"></div>
+        <button id="menu-profile" type="button" class="menu-profile" hidden aria-label="Profile" title="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0"/></svg><span id="menu-profile-name"></span></button>
+        <div id="menu-panel" hidden>
+        <div id="menu-account" hidden>
+          <h2>Enter the district</h2>
+          <p>Sign in to keep your username, rank and CV with your account.</p>
+          <nav class="menu-actions menu-actions-col" aria-label="Account">
+            <button id="account-existing" type="button" class="glass-btn primary">Sign in</button>
+            <button id="account-new" type="button" class="glass-btn" hidden>Create account</button>
+            <button id="account-back" type="button" class="glass-btn">Back</button>
+          </nav>
+        </div>
+        <div id="menu-signup" hidden>
+          <h2>Choose your look</h2>
+          <p>Pick a display name and body for your account.</p>
+          <form id="signup-form">
+            <label class="field">
+              Name
+              <input id="signup-name" name="name" type="text" maxlength="24" autocomplete="name" required />
+            </label>
+            <fieldset class="bodies">
+              <legend>Body</legend>
+              <label>
+                <input type="radio" name="body" value="player" checked />
+                Gentleman
+              </label>
+              <label>
+                <input type="radio" name="body" value="zuri" />
+                Lady
+              </label>
+            </fieldset>
+            <p id="signup-error" class="menu-error" hidden></p>
+            <button type="submit" class="primary">Enter the district</button>
+          </form>
+          <button id="signup-back" type="button">Back</button>
+        </div>
+        <div id="menu-page" hidden>
+          <button id="menu-back-top" type="button" class="menu-back-top" aria-label="Back to the start">‹ Back</button>
+          <h2 id="menu-page-title"></h2>
+          <div id="menu-page-body"></div>
+        </div>
+        </div>
+      </div>
+      <div id="boot" class="hidden" role="status" aria-hidden="true">
+        <p class="boot-wordmark">Grind District</p>
+        <div class="boot-bar" aria-hidden="true"><i></i></div>
+        <p id="boot-text">Opening the district</p>
+      </div>
+    </div>
+    <noscript>
+      <main class="noscript-about">
+        <h1>Learn it, try it and prove it.</h1>
+        <p>A free Web3 learning game.</p>
+        <p>Learn Web3 from scratch. Try short exercises, then practise in a sandbox with play money.</p>
+        <p>No wallet needed to start.</p>
+        <p><a href="/grind-district-privacy-preview/demo">Interactive demo</a> · <a href="/grind-district-privacy-preview/how-it-works">How it works: a beginner's guide</a> · <a href="/grind-district-privacy-preview/certificates">Certificates</a> · <a href="/grind-district-privacy-preview/vs-courses">Grind District vs Web3 courses</a> · <a href="/grind-district-privacy-preview/shipped.html">What we shipped</a></p>
+        <p>The game needs JavaScript turned on to play.</p>
+      </main>
+    </noscript>
+    <!-- Works even if the entry module never arrives or this browser cannot parse it. -->
+    <div id="launch-help" hidden role="alert" style="position:fixed;inset:0;z-index:2147483647;background:#08161b;color:#effff8;font:16px/1.5 system-ui;text-align:center;padding:20vh 24px 24px;overflow:auto">
+      <img src="./brand/logo-new.webp" alt="Grind District" width="112" />
+      <h2>Still waiting for the city?</h2>
+      <a href="/grind-district-privacy-preview/demo" style="display:inline-block;color:#edfff6;border:1px solid #82ebba;border-radius:24px;padding:10px 18px;background:#123d31;font-weight:700;text-decoration:none">Interactive demo</a>
+      <p>Check your connection and try again. If you opened this link in another app, try your phone’s browser.</p>
+      <button type="button" style="font:700 16px system-ui;color:#021b10;background:linear-gradient(#73ffbb,#06ed79 45%,#00c969);border:none;border-radius:24px;padding:11px 23px;box-shadow:0 4px #017740">Try again</button>
+    </div>
+    <script>
+      (function () {
+        var help = document.getElementById('launch-help')
+        function offerRetry() { help.hidden = false }
+        function failed(e) {
+          if (e.target && e.target.tagName === 'SCRIPT' && e.target.type === 'module') offerRetry()
+        }
+        var timer = setTimeout(offerRetry, 20000)
+        window.addEventListener('error', failed, true)
+        help.querySelector('button').onclick = function () { location.reload() }
+        window.addEventListener('gd:ready', function () {
+          clearTimeout(timer)
+          window.removeEventListener('error', failed, true)
+          help.remove()
+        }, { once: true })
+      })()
+    </script>
+  </body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Compare Web3 courses · Grind District</title>
+<meta name="description" content="Compare the first thing you can try in Grind District, CryptoZombies and LearnWeb3, from a no-code Campus lesson to a smart contract.">
+<link rel="canonical" href="https://www.grinddistrict.app/vs-courses">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grind District">
+<meta property="og:title" content="Compare Web3 courses · Grind District">
+<meta property="og:description" content="Compare the first thing you can try in Grind District, CryptoZombies and LearnWeb3, from a no-code Campus lesson to a smart contract.">
+<meta property="og:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:secure_url" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<meta property="og:url" content="https://www.grinddistrict.app/vs-courses">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compare Web3 courses · Grind District">
+<meta name="twitter:description" content="Compare the first thing you can try in Grind District, CryptoZombies and LearnWeb3, from a no-code Campus lesson to a smart contract." />
+<meta name="twitter:image" content="https://www.grinddistrict.app/og-city-v6.jpg" />
+<meta name="twitter:image:alt" content="Grind District logo above the 3D plaza. Learn Web3 by playing. Start free. No wallet needed." />
+<link rel="icon" href="/grind-district-privacy-preview/favicon.ico" sizes="48x48">
+<script src="/grind-district-privacy-preview/guide-pages.js"></script>
+<link rel="stylesheet" href="/grind-district-privacy-preview/demo/city-tour.css?replay=1">
+<link rel="stylesheet" href="/grind-district-privacy-preview/guide-pages.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/grind-district-privacy-preview/" aria-label="Grind District home"><img src="/grind-district-privacy-preview/brand/logo-new.webp" width="733" height="453" alt="Grind District"></a>
+  <nav aria-label="City guide">
+    <a href="/grind-district-privacy-preview/how-it-works">Guide</a>
+    <a href="/grind-district-privacy-preview/shipped.html">Updates</a>
+  </nav>
+  <button type="button" hidden class="btn" id="theme-toggle">
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g>
+      <path class="moon" d="M21 13a9 9 0 0 1-10-10A9 9 0 1 0 21 13Z"/>
+    </svg>
+  </button>
+</header>
+<main>
+  <small>Compare courses</small>
+  <h1>Where should I start with Web3?</h1>
+  <p class="lead">You can learn how a wallet works without writing code. If you want to build one, you’ll need a different starting point.</p>
+  <h2 class="section-title">What do you want to try?</h2>
+  <section class="route">
+    <h3>Practise before using real money</h3>
+    <p>In Grind District, spot a fake offer or make a practice trade with play money. Pass a Campus lesson to see it on your CV.</p>
+    <a class="btn primary" href="/grind-district-privacy-preview/?src=compare">Play free</a>
+  </section>
+  <section class="route">
+    <h3>Write a smart contract</h3>
+    <p>CryptoZombies teaches Solidity through a game you code in your browser.</p>
+    <a class="btn" href="https://cryptozombies.io/">CryptoZombies</a>
+  </section>
+  <section class="route">
+    <h3>Build a blockchain app</h3>
+    <p>LearnWeb3 offers developer tracks with projects. Its Stacks course takes you from the basics to a testnet project.</p>
+    <a class="btn" href="https://learnweb3.io/degrees/stacks-developer-degree/introduction-to-stacks/">LearnWeb3</a>
+  </section>
+  <h2 class="section-title">How the three compare</h2>
+  <div class="comparison">
+    <article>
+      <h3>Grind District</h3>
+      <dl>
+        <dt>Start with</dt><dd>How the internet and money work</dd>
+        <dt>Coding</dt><dd>None required</dd>
+        <dt>Practice</dt><dd>City jobs, wallet safety, trading and DeFi with play money</dd>
+        <dt>Result</dt><dd>A CV with lesson certificates</dd>
+      </dl>
+    </article>
+    <article>
+      <h3>CryptoZombies</h3>
+      <dl>
+        <dt>Start with</dt><dd>Solidity basics</dd>
+        <dt>Coding</dt><dd>In the browser</dd>
+        <dt>Practice</dt><dd>Write and test parts of a game contract</dd>
+        <dt>Result</dt><dd>Smart contract code you wrote</dd>
+      </dl>
+    </article>
+    <article>
+      <h3>LearnWeb3</h3>
+      <dl>
+        <dt>Start with</dt><dd>A track such as Stacks</dd>
+        <dt>Coding</dt><dd>Depends on the track</dd>
+        <dt>Practice</dt><dd>Build an app using that network’s tools</dd>
+        <dt>Result</dt><dd>A developer project</dd>
+      </dl>
+    </article>
+  </div>
+  <p class="note">Check each provider’s page for current courses, costs and prerequisites.</p>
+  <h2 class="section-title">Your first lesson in the city</h2>
+  <p>Start as a guest without a wallet or download. Campus has 49 lessons across six worlds. A guest certificate stays on this device. Save your progress to an account to share verified proof. Minting a non-transferable copy on Base is optional.</p>
+  <div class="actions">
+    <a class="btn primary" href="/grind-district-privacy-preview/?lesson=internet&amp;src=compare&amp;guided=1">Start a lesson</a>
+    <a class="btn" href="/grind-district-privacy-preview/demo">Try the demo</a>
+  </div>
+</main>
+<footer>
+  <div class="actions">
+    <a class="btn" href="/grind-district-privacy-preview/how-it-works">How it works</a>
+    <a class="btn" href="/grind-district-privacy-preview/certificates">Certificates</a>
+    <a class="btn" href="/grind-district-privacy-preview/stats.html">City stats</a>
+  </div>
+  <p class="note">© 2026 ZU LABS LTD, RC 10060779</p>
+</footer>
+<script>
+// Pass the visitor's source on: the ?src= they arrived with (or the site that sent them, from the referrer) goes to
+// the Play buttons and the other guide pages, so the city's stats can tell X from LinkedIn from Telegram.
+(function () {
+  try {
+    var q = new URLSearchParams(location.search), src = q.get('src') || q.get('utm_source') || ''
+    if (!src && document.referrer) {
+      var h = new URL(document.referrer).hostname.replace(/^www\./, '')
+      var known = [[/(^|\.)t\.co$|twitter\.com$|(^|\.)x\.com$/, 'x'], [/linkedin\.|lnkd\.in/, 'linkedin'], [/(^|\.)t\.me$|telegram/, 'telegram'], [/whatsapp/, 'whatsapp'], [/facebook\.|fb\.(com|me)/, 'facebook'], [/instagram\./, 'instagram'], [/warpcast|farcaster/, 'farcaster'], [/reddit\./, 'reddit'], [/youtube\.|youtu\.be/, 'youtube'], [/google\./, 'google'], [/bing\./, 'bing'], [/duckduckgo/, 'duckduckgo'], [/chatgpt\.|openai\./, 'chatgpt'], [/perplexity/, 'perplexity'], [/claude\.ai/, 'claude'], [/gemini\.google|bard\./, 'gemini'], [/github\./, 'github']]
+      if (!/grinddistrict/.test(h)) { src = 'web'; for (var i = 0; i < known.length; i++) if (known[i][0].test(h)) { src = known[i][1]; break } }
+    }
+    src = src.replace(/[^\w.-]/g, '').slice(0, 40)
+    if (!src) return
+    var page = location.pathname.replace(/\.html$/, '').replace(/^\//, '') || 'home'
+    var links = document.querySelectorAll('a[href^="/grind-district-privacy-preview/"]')
+    for (var j = 0; j < links.length; j++) {
+      var a = links[j], u = new URL(a.getAttribute('href'), location.origin)
+      if (/\.(png|jpe?g|webp|ico|txt|xml)$/.test(u.pathname)) continue
+      u.searchParams.set('src', src)
+      if (u.pathname === '/grind-district-privacy-preview/') u.searchParams.set('utm_content', page)
+      a.setAttribute('href', u.pathname + u.search + u.hash)
+    }
+  } catch (e) { /* links keep their own source */ }
+})()
+</script>
+</body>
+</html>

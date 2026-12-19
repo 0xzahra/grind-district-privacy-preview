@@ -1,0 +1,1 @@
+import"./preload-helper-BmaJr4lw.js";import"./i18n-CyvQeGyW.js";import{t as e}from"./studioPlayer-BK1aVh--.js";var t=Number(new URLSearchParams(location.search).get(`clip`))-1,n=()=>location.assign(`/?lesson=marketing`);document.querySelector(`main`).append(e({back:n,leave:n,start:t}));

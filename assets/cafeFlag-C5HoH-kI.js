@@ -1,0 +1,1 @@
+var e=`McGrind coffee bar`,t=`McGrind board`,n=[`Read the café board`,`Read the McGrind board`],r=`Read the McGrind board`;export{r as i,t as n,e as r,n as t};

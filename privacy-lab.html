@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-ui="dark">
+<head>
+<script>
+/* Static preview only (GitHub Pages has no server functions). Answers the game's own read-only /api calls from
+   snapshots of the public live responses taken on 19 Dec 2026, so the preview loads without 404s. Nothing is sent anywhere. */
+(function () {
+  var snap = {"track?op=prices": {"at": "2026-12-19T07:53:35.791Z", "src": "Coinbase", "coins": [{"s": "BTC", "last": 47266.95, "open": 44768.93, "high": 47339.31, "low": 43773.67}, {"s": "ETH", "last": 1575.53, "open": 1429.62, "high": 1580.64, "low": 1417.64}, {"s": "SOL", "last": 60.38, "open": 55.57, "high": 60.48, "low": 54.61}, {"s": "XRP", "last": 0.7993, "open": 0.7593, "high": 0.8, "low": 0.7474}, {"s": "LINK", "last": 7.984, "open": 7.589, "high": 8.082, "low": 7.468}, {"s": "AVAX", "last": 6.189, "open": 5.916, "high": 6.194, "low": 5.816}, {"s": "DOT", "last": 0.5949, "open": 0.5773, "high": 0.5984, "low": 0.5621}, {"s": "NEAR", "last": 2.4448, "open": 2.2647, "high": 2.4623, "low": 2.225}, {"s": "SUI", "last": 0.6174, "open": 0.5635, "high": 0.618, "low": 0.5556}, {"s": "DOGE", "last": 0.05008, "open": 0.04589, "high": 0.05023, "low": 0.04525}, {"s": "SHIB", "last": 3.35e-06, "open": 3.18e-06, "high": 3.35e-06, "low": 3.13e-06}, {"s": "PEPE", "last": 4.25e-06, "open": 3.77e-06, "high": 4.27e-06, "low": 3.72e-06}, {"s": "WIF", "last": 0.12138, "open": 0.11318, "high": 0.12222, "low": 0.11036}, {"s": "BONK", "last": 2.05e-06, "open": 1.92e-06, "high": 2.05e-06, "low": 1.89e-06}, {"s": "ADA", "last": 0.13557, "open": 0.12698, "high": 0.13585, "low": 0.12492}, {"s": "LTC", "last": 43.244, "open": 40.576, "high": 43.468, "low": 40.047}, {"s": "BCH", "last": 188.16, "open": 176.99, "high": 188.34, "low": 171.39}, {"s": "UNI", "last": 4.449, "open": 4.007, "high": 4.4965, "low": 3.9536}, {"s": "AAVE", "last": 96.35, "open": 92.64, "high": 99.91, "low": 90.79}, {"s": "ATOM", "last": 0.992, "open": 0.9259, "high": 0.9946, "low": 0.914}, {"s": "ARB", "last": 0.11184, "open": 0.10546, "high": 0.11248, "low": 0.10317}, {"s": "OP", "last": 0.06587, "open": 0.06447, "high": 0.06631, "low": 0.063}, {"s": "APT", "last": 0.3765, "open": 0.3438, "high": 0.38, "low": 0.3393}, {"s": "FIL", "last": 0.47, "open": 0.4278, "high": 0.482, "low": 0.4188}, {"s": "XLM", "last": 0.121762, "open": 0.11748, "high": 0.121836, "low": 0.114068}, {"s": "HBAR", "last": 0.04895, "open": 0.04685, "high": 0.04901, "low": 0.04597}, {"s": "ICP", "last": 1.5273, "open": 1.4683, "high": 1.5478, "low": 1.4297}, {"s": "ETC", "last": 5.071, "open": 4.669, "high": 5.105, "low": 4.628}, {"s": "POL", "last": 0.06104, "open": 0.05951, "high": 0.06112, "low": 0.05724}, {"s": "INJ", "last": 5.045, "open": 4.762, "high": 5.091, "low": 4.679}]}, "track?op=features": {"askZahra": false}, "track?op=stats": {"registered": 116, "signups": 116, "signIns": 123, "activeToday": 53, "agentsRegistered": 5, "agentsOnline": 0, "mintsBase": 0, "baseSource": "rpc", "mintsNear": 2, "mintsNearNetwork": "testnet", "walletConnections": 114, "walletsFrom": "privy", "gameWallets": 113, "ownWallets": 1, "cloudSaves": 114, "cloudSavesToday": 1, "logouts": 15, "deletions": 0, "learners": 55, "lessonsPassed": 114, "certificates": 47, "returning7d": 5, "nearAccounts": 5, "visitorsAll": 2472, "newVisitorsToday": 50, "visitsToday": 62}, "agent-list": {"agents": []}};
+  var base = new URL('.', document.baseURI).pathname;
+  var real = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    try {
+      var raw = typeof input === 'string' ? input : (input && input.url) || String(input);
+      var u = new URL(raw, location.href);
+      var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+      if (u.origin === location.origin && u.pathname.indexOf(base + 'api/') === 0) {
+        var key = u.pathname.slice((base + 'api/').length) + u.search;
+        var body = snap[key];
+        if (body === undefined && method !== 'GET') body = { ok: false, preview: true };
+        if (body === undefined) body = { preview: true };
+        return Promise.resolve(new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }));
+      }
+    } catch (e) { /* fall through */ }
+    return real(input, init);
+  };
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>Grind District · Privacy Lab</title>
+<meta name="description" content="See what a public BNB Chain transaction receipt reveals, then compare it with a real AnomaPay Protocol Adapter transaction and try the official Anoma App SDK in your browser.">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+  <script type="module" crossorigin src="./assets/privacy-lab-CTcb0-oL.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-BmaJr4lw.js">
+  <link rel="stylesheet" crossorigin href="./assets/privacy-lab-3UYflepj.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="brand-mark">GD</span><span>Grind District <em>Privacy Lab</em></span></a>
+  <a class="pill back" id="back-city" href="./">← Back to City</a>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">AnomaPay × BNB Privacy Hackathon</p>
+    <h1>What does a public payment tell everyone?</h1>
+    <p class="lead">Tap through a real BNB Chain receipt to see what anyone can read. Then compare it with a real AnomaPay transaction, and try the official Anoma App SDK yourself.</p>
+    <nav class="steps" aria-label="Lab sections">
+      <a href="#public">1 · Public receipt</a>
+      <a href="#anoma">2 · AnomaPay receipt</a>
+      <a href="#sdk">3 · Try the SDK</a>
+      <a href="#quiz">4 · Quick check</a>
+    </nav>
+  </section>
+
+  <section id="public" class="card">
+    <p class="eyebrow">Step 1</p>
+    <h2>A normal USDT transfer on BNB Chain</h2>
+    <p>This is a real transaction: 10 USDT sent from one wallet to another. Nothing here is hidden. Tap any highlighted part to learn what it reveals.</p>
+    <div class="facts" id="public-facts"></div>
+    <h3 class="sub">Call data <span class="muted">(what the sender asked the contract to do)</span></h3>
+    <div class="hex" id="public-input"></div>
+    <h3 class="sub">Receipt log <span class="muted">(what the contract recorded)</span></h3>
+    <div class="hex" id="public-log"></div>
+    <div class="explain" id="public-explain" aria-live="polite">
+      <strong>Tap a highlighted field above.</strong>
+      <p>Each part of a public receipt tells a story about who paid whom, how much, and when.</p>
+    </div>
+    <div class="reveal-row">
+      <button class="btn" id="reveal-all" type="button">Show everything this receipt reveals</button>
+    </div>
+    <ul class="reveals" id="public-reveals" hidden></ul>
+    <p class="source">Source: BNB Smart Chain transaction <a id="public-link" target="_blank" rel="noopener">on BscScan</a>, read with a public RPC on 19 Dec 2026.</p>
+  </section>
+
+  <section id="anoma" class="card">
+    <p class="eyebrow">Step 2</p>
+    <h2>A real AnomaPay transaction on BNB Chain</h2>
+    <p>This transaction was sent to the Anoma Protocol Adapter on BNB Chain, the contract AnomaPay uses to settle shielded operations. Compare it with the public transfer.</p>
+    <div class="compare">
+      <div>
+        <h3>Public USDT transfer</h3>
+        <ul id="cmp-public"></ul>
+      </div>
+      <div>
+        <h3>AnomaPay Protocol Adapter</h3>
+        <ul id="cmp-anoma"></ul>
+      </div>
+    </div>
+    <h3 class="sub">What the AnomaPay receipt recorded</h3>
+    <div class="tags" id="anoma-tags"></div>
+    <details class="raw">
+      <summary>Show the raw AnomaPay call data and logs</summary>
+      <div class="hex small" id="anoma-raw"></div>
+    </details>
+    <div class="honest">
+      <h3>What this shows, honestly</h3>
+      <ul>
+        <li><strong>Shown:</strong> the AnomaPay receipt has no readable sender wallet, receiver wallet or amount for the shielded value. Instead it records commitments and a nullifier, which carry hashes and encrypted data.</li>
+        <li><strong>Still public:</strong> that an AnomaPay transaction happened, when it happened, the address that submitted it, the gas paid, and how many commitments and nullifiers it carried.</li>
+        <li><strong>Not shown here:</strong> this lab did not make a shielded transfer, and it does not prove anonymity. Deposits into and withdrawals from the shielded pool touch public wallets, and timing or amounts at those edges can still link people.</li>
+        <li><strong>Not verified:</strong> which kind of AnomaPay operation this transaction was (deposit, private send or withdrawal). The Anoma Explorer lists it with three commitments and one nullifier.</li>
+      </ul>
+    </div>
+    <p class="source">Source: BNB Smart Chain transaction <a id="anoma-link" target="_blank" rel="noopener">on BscScan</a>, listed by the <a id="anoma-explorer" target="_blank" rel="noopener">Anoma Explorer</a>. Adapter address from Anoma's published contract list.</p>
+  </section>
+
+  <section id="sdk" class="card">
+    <p class="eyebrow">Step 3</p>
+    <h2>Try the official Anoma App SDK</h2>
+    <p>To receive a private payment, an AnomaPay user shares a <strong>Pay Address</strong>. It packs four public keys into one string, and senders use it to encrypt the payment for that person. Press the button to create a practice Pay Address with the official <code>@anomaorg/anoma-app-sdk</code>, right in your browser.</p>
+    <div class="actions">
+      <button class="btn primary" id="make-keys" type="button">Create a practice Pay Address</button>
+      <button class="btn" id="check-address" type="button" disabled>Check it with the SDK</button>
+      <button class="btn" id="tamper-address" type="button" disabled>Change one character</button>
+    </div>
+    <div id="sdk-status" class="status" role="status">The SDK loads only when you press the button.</div>
+    <div id="sdk-out" class="sdk-out" hidden>
+      <div class="kv"><span>Pay Address</span><code id="pay-address"></code></div>
+      <div class="keys" id="pay-keys"></div>
+    </div>
+    <div class="honest">
+      <h3>Safety notes</h3>
+      <ul>
+        <li>The practice keys are random, exist only in this page's memory, and disappear when you reload. Never send funds to a practice address.</li>
+        <li>This page never asks for a wallet, private key or seed phrase, and never signs or sends a transaction.</li>
+        <li>A real shielded payment also needs the AnomaPay backend to build a zero-knowledge proof and a funded wallet to deposit. That part is not done here.</li>
+      </ul>
+    </div>
+    <p class="source">SDK: <a href="https://docs.anoma.net/sdk-overview" target="_blank" rel="noopener">Anoma App SDK docs</a> · App: <a href="https://anomapay.app/" target="_blank" rel="noopener">anomapay.app</a></p>
+  </section>
+
+  <section id="quiz" class="card">
+    <p class="eyebrow">Step 4</p>
+    <h2>Quick check</h2>
+    <div id="quiz-box"></div>
+  </section>
+</main>
+
+<footer>
+  <a class="btn back-bottom" id="back-city-bottom" href="./">← Back to City</a>
+  <p>A lab by ZU LABS LTD, RC 10060779</p>
+  <p class="muted">Built for learning. Free, no wallet needed, no token.</p>
+</footer>
+</body>
+</html>
